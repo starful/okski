@@ -86,3 +86,11 @@ def test_place_photos_are_never_stored():
     for f in (ROOT / "app").rglob("*"):
         if f.is_file() and f.suffix in {".md", ".json", ".html"}:
             assert "googleusercontent.com" not in f.read_text() and "/photos/" not in f.read_text(), f
+
+
+def test_video_shows_only_when_the_page_has_one(monkeypatch):
+    real = site.render_md
+    monkeypatch.setattr(site, "render_md", lambda *a: ({**real(*a)[0], "youtube_id": None}, real(*a)[1]))
+    assert "youtube-nocookie" not in c.get("/ski/gala_yuzawa_ko").text
+    monkeypatch.setattr(site, "render_md", lambda *a: ({**real(*a)[0], "youtube_id": "abcdefghijk"}, real(*a)[1]))
+    assert "youtube-nocookie.com/embed/abcdefghijk" in c.get("/ski/gala_yuzawa_ko").text

@@ -13,6 +13,12 @@
     </div>
     {{ place_photo(post.place_id, post.title.split(':')[0], 0, 'detail-img', true) }}
     <dl class="fact-box"><div><dt>가는 길</dt><dd>{{ post.access }}</dd></div><div><dt>어른 하루 비용</dt><dd>{{ post.day_cost }}</dd></div></dl>
+    {% if post.youtube_id %}
+    <figure class="detail-video">
+        <iframe src="https://www.youtube-nocookie.com/embed/{{ post.youtube_id }}" title="{{ post.title.split(':')[0] }} 영상" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <figcaption><a href="https://www.youtube.com/watch?v={{ post.youtube_id }}" target="_blank" rel="noopener noreferrer nofollow">YouTube에서 열기 ↗</a></figcaption>
+    </figure>
+    {% endif %}
     <div class="detail-content">{{ content|safe }}</div>
     {% include '_sources.html' %}
     <section class="related"><h2>함께 읽기 좋은 가이드</h2><ul>{% for g in guides %}<li><a href="/guide/{{ g.id }}">{{ g.title }}</a></li>{% endfor %}</ul></section>
