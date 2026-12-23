@@ -5,3 +5,5 @@ flask-compress
 gunicorn
 python-frontmatter
 markdown
+firebase-admin
+google-cloud-firestore

@@ -21,6 +21,8 @@
     {% endif %}
     <div class="detail-content">{{ content|safe }}</div>
     {% include '_sources.html' %}
+    {% include 'partials/share_bar.html' %}
+    {% include 'partials/reactions.html' %}
     <section class="related"><h2>{{ t.related_guides }}</h2><ul>{% for g in guides %}<li><a href="/guide/{{ g.id }}">{{ g.title }}</a></li>{% endfor %}</ul></section>
     <section class="related"><h2>{{ t.other_resorts }}</h2><div class="onsen-grid">{% for r in others %}{{ resort_card(r) }}{% endfor %}</div></section>
     <div class="back-row"><a href="{{ url('/') }}" class="back-btn">🗺️ {{ t.back_map }}</a></div>

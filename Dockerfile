@@ -3,6 +3,7 @@ WORKDIR /srv
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 COPY app ./app
+COPY visitkit ./visitkit
 RUN useradd --no-create-home web
 USER web
 ENV PORT=8080

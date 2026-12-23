@@ -30,6 +30,7 @@
     {% block main %}{% endblock %}
     {% include 'footer.html' %}
     <script src="/static/js/photos.js"></script>
+    <script src="/static/js/visit_track.js" defer></script>
     {% block scripts %}{% endblock %}
     {% if maps_key and path %}<script async src="https://maps.googleapis.com/maps/api/js?key={{ maps_key }}&libraries=marker,places&loading=async&language={{ lang }}&region=JP&callback=mapsReady" onerror="mapsFailed()"></script>
     {% else %}<script>mapsFailed();</script>{% endif %}

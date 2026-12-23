@@ -19,5 +19,5 @@ $DEPLOY || exit 0
 
 gcloud run deploy okski --source . --quiet \
   --project "${GCP_PROJECT_ID:-starful-258005}" --region us-central1 --allow-unauthenticated \
-  --update-env-vars OKSKI_LIVE=1 \
-  --update-secrets GOOGLE_MAPS_API_KEY=JPFUN_GOOGLE_MAPS_API_KEY:latest
+  --update-env-vars OKSKI_LIVE=1,STORE_BACKEND=firestore,FIRESTORE_COLLECTION=okski \
+  --update-secrets GOOGLE_MAPS_API_KEY=JPFUN_GOOGLE_MAPS_API_KEY:latest,VISITLOG_SECRET=VISITLOG_SECRET:latest

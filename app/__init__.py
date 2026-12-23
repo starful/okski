@@ -3,12 +3,13 @@
 언어: 글은 파일 이름 끝의 언어를 따른다. 첫 화면, /guide, /about, /privacy는 ?lang=en, ?lang=ja이고 없으면 한국어다.
 """
 import os
+from pathlib import Path
 
 import frontmatter  # noqa: F401  (tests read it from here)
 from flask import Flask, redirect, render_template, request
 from flask_compress import Compress
 
-from .config import SITE_CONFIG
+from .config import FAMILY_SITE_ID, SITE_CONFIG
 from .content_loader import (  # noqa: F401  (tests read these from here)
     CACHED_DATA,
     CONTENT_DIR,
@@ -25,6 +26,7 @@ from .content_loader import (  # noqa: F401  (tests read these from here)
     page_url,
 )
 from .i18n import LOCALES, T
+from .reactions import reactions_bp
 from .routes import register_routes
 
 LIVE = os.getenv("OKSKI_LIVE") == "1"
@@ -32,6 +34,7 @@ MAPS_KEY = os.getenv("GOOGLE_MAPS_API_KEY", "").strip()
 
 app = Flask(__name__)
 Compress(app)
+app.register_blueprint(reactions_bp)
 register_routes(app)
 
 
@@ -63,3 +66,14 @@ def headers(resp):
 @app.errorhandler(404)
 def not_found(_):
     return render_template("404.html", path=None, alternates={}), 404
+
+
+# Anonymous visit log for Starful HQ「이용자 보기」
+try:
+    from visitkit.flask_api import register_visitlog
+except ImportError:
+    import sys
+
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    from visitkit.flask_api import register_visitlog
+register_visitlog(app, site_id=FAMILY_SITE_ID, db_path=Path(__file__).resolve().parents[1] / "data" / "visitlog.sqlite3")

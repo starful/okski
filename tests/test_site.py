@@ -132,3 +132,18 @@ def test_video_shows_only_when_the_page_has_one(monkeypatch):
     assert "youtube-nocookie" not in c.get("/ski/gala_yuzawa_ko").text
     monkeypatch.setattr(ski_routes, "render_md", lambda *a: ({**real(*a)[0], "youtube_id": "abcdefghijk"}, real(*a)[1]))
     assert "youtube-nocookie.com/embed/abcdefghijk" in c.get("/ski/gala_yuzawa_ko").text
+
+
+def test_articles_have_share_and_likes():
+    for p in [r["link"] for r in site.RESORTS] + [f"/guide/{g['id']}" for g in site.GUIDES]:
+        t = c.get(p).text
+        assert 'class="share-bar"' in t and 'class="reaction-panel"' in t, p
+        assert "/card/" not in t, p
+    assert 'class="reaction-panel"' not in c.get("/").text
+
+
+def test_visit_log_is_closed_without_a_token(monkeypatch):
+    for name in ("VISITLOG_HQ_TOKEN", "VISITLOG_SECRET", "SESSION_SECRET"):
+        monkeypatch.delenv(name, raising=False)
+    assert c.get("/hq/api/users").status_code == 404
+    assert "/static/js/visit_track.js" in c.get("/").text

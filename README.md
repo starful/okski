@@ -60,6 +60,8 @@ tests/
 | `/guide`, `/guide/<id>_<lang>` | 가이드 |
 | `/about`, `/privacy` | 소개, 개인정보 |
 | `/api/resorts` | 지도 데이터 |
+| `/api/reactions/<id>` | 좋아요 수 |
+| `/events`, `/hq/api/users` | 방문 기록 (`visitkit/`). 읽기는 열쇠가 있어야 한다 |
 | `/sitemap.xml`, `/robots.txt` | 검색 로봇용 |
 
 ## 언어
