@@ -32,7 +32,7 @@ Zao Onsen Ski Resort has 12 courses, with a total skiing distance of 30.86 km. T
 
 ## Season and Lift Hours
 
-The resort is scheduled to open for the 2026/27 season on 12 December 2026, with the season expected to run until as late as 5 May 2027. Lifts and the ropeway operate from 08:30 to 17:00. Keep in mind that opening dates and operating hours depend on snow conditions, so it is worth checking the official announcements close to your travel date rather than relying on this schedule alone.
+The 2026/27 season was scheduled to open on 12 December 2026, but on 11 December no course could be skied because of a lack of snow. On 21 December the resort [announced](https://zaomountainresort.com/ski_news/ski_news-7644/) that only one lift, on the Chuo slope, would run. The night skiing dates below may also change with the snow, so check the [lift status page](https://zaomountainresort.com/ropeway-lift-information/) before you travel. The season is expected to run until as late as 5 May 2027. Lifts and the ropeway operate from 08:30 to 17:00. Keep in mind that opening dates and operating hours depend on snow conditions, so it is worth checking the official announcements close to your travel date rather than relying on this schedule alone.
 
 ## Night Skiing
 
