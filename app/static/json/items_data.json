@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-23",
-  "total_count": 5,
+  "last_updated": "2026-12-24",
+  "total_count": 6,
   "resorts": [
     {
       "id": "gala_yuzawa_en",
@@ -313,6 +313,72 @@
       "access": "삿포로역에서 예약 버스 1시간 37분",
       "day_cost": "버스 + 리프트 묶음 9,800엔",
       "summary": "왕복 버스와 1일권을 묶은 표가 쌉니다. 예약 마감 시간과 돌아오는 버스를 정리했습니다."
+    },
+    {
+      "id": "zao_onsen_en",
+      "link": "/ski/zao_onsen_en",
+      "order": 6,
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "lang": "en",
+      "title": "Zao Onsen Ski Resort: Access, Courses and Night Skiing",
+      "lat": 38.1673,
+      "lng": 140.394,
+      "categories": [
+        "From Tokyo",
+        "Day trip",
+        "Night skiing",
+        "Beginner area"
+      ],
+      "place_id": "ChIJhYs4NwtLil8RyH0XdDex-OA",
+      "address": "Yamagata Prefecture, Zao Onsen",
+      "access": "Shinkansen to Sendai or Yamagata Station, then a bus to Zao Onsen Bus Terminal; a direct highway bus also runs from Sendai Station East Exit.",
+      "day_cost": "8,000 yen for an adult 1-day lift ticket in regular season; the price changes by season (see table).",
+      "summary": "Zao Onsen Ski Resort in Yamagata has 12 courses, a free kids' snow park and several terrain parks for freestyle riders. This guide covers access from Tokyo and Sendai, lift hours, and parking fees so you can plan a day trip or longer stay."
+    },
+    {
+      "id": "zao_onsen_ja",
+      "link": "/ski/zao_onsen_ja",
+      "order": 6,
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "lang": "ja",
+      "title": "蔵王温泉スキー場: キッズとフリースタイルボーダーが楽しめるスキー場",
+      "lat": 38.1673,
+      "lng": 140.394,
+      "categories": [
+        "東京から",
+        "日帰り",
+        "ナイター",
+        "初心者エリア"
+      ],
+      "place_id": "ChIJhYs4NwtLil8RyH0XdDex-OA",
+      "address": "山形県山形市",
+      "access": "東京駅から山形新幹線または東北新幹線とバスを乗り継いで向かいます。",
+      "day_cost": "リフト1日券は大人8,000円（レギュラーシーズン）です。",
+      "summary": "蔵王温泉スキー場は家族向けの無料キッズスペースと、フリースタイル向けのスノーボードパークを併せ持つスキー場です。コースは12本、総滑走距離30.86kmで、初級・中級・上級がバランスよく配分されています。"
+    },
+    {
+      "id": "zao_onsen_ko",
+      "link": "/ski/zao_onsen_ko",
+      "order": 6,
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "lang": "ko",
+      "title": "자오온천: 가족과 보더를 위한 야마가타 스키장",
+      "lat": 38.1673,
+      "lng": 140.394,
+      "categories": [
+        "도쿄에서",
+        "당일치기",
+        "야간 스키",
+        "초보 구역"
+      ],
+      "place_id": "ChIJhYs4NwtLil8RyH0XdDex-OA",
+      "address": "야마가타현 자오온천",
+      "access": "도쿄역에서 신칸센으로 야마가타역 또는 센다이역까지 간 뒤 버스로 환승합니다.",
+      "day_cost": "8,000엔(어른 1일권, 레귤러 시즌 기준)",
+      "summary": "자오온천 스키장은 무료 키즈 스노우파크와 다양한 스노우보드 파크를 갖춰 가족과 프리스타일 보더에게 좋습니다. 다만 나이터는 한 곳뿐이고 주말·연말연시 주차는 유료입니다."
     }
   ]
 }
