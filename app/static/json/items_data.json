@@ -1,6 +1,6 @@
 {
   "last_updated": "2026-12-24",
-  "total_count": 6,
+  "total_count": 7,
   "resorts": [
     {
       "id": "gala_yuzawa_en",
@@ -379,6 +379,66 @@
       "access": "도쿄역에서 신칸센으로 야마가타역 또는 센다이역까지 간 뒤 버스로 환승합니다.",
       "day_cost": "8,000엔(어른 1일권, 레귤러 시즌 기준)",
       "summary": "자오온천 스키장은 무료 키즈 스노우파크와 다양한 스노우보드 파크를 갖춰 가족과 프리스타일 보더에게 좋습니다. 다만 나이터는 한 곳뿐이고 주말·연말연시 주차는 유료입니다."
+    },
+    {
+      "id": "karuizawa_prince_en",
+      "link": "/ski/karuizawa_prince_en",
+      "order": 7,
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "lang": "en",
+      "title": "Karuizawa Prince Hotel Ski Resort: Free Shuttle, Free Lift for Kids",
+      "lat": 36.33889,
+      "lng": 138.64444,
+      "categories": [
+        "From Tokyo",
+        "Day trip"
+      ],
+      "place_id": "ChIJRybfDJzUHWARK46DdvT5pH8",
+      "address": "Nagano Prefecture, Karuizawa",
+      "access": "Walk about 10 minutes, take a taxi about 2 minutes, or ride the free shuttle bus from Karuizawa Shinkansen Station's south exit.",
+      "day_cost": "Shuttle bus between the station and the resort is free; adult 1-day lift ticket price ranges from 8,000 yen to 13,000 yen at the ticket window, depending on the season.",
+      "summary": "Karuizawa Prince Hotel Ski Resort sits a short walk from Karuizawa Shinkansen Station, with a free shuttle bus and free lift tickets for all elementary-school-age children. Hotel guests can walk to the slopes and buy lift tickets at a guest-only price."
+    },
+    {
+      "id": "karuizawa_prince_ja",
+      "link": "/ski/karuizawa_prince_ja",
+      "order": 7,
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "lang": "ja",
+      "title": "軽井沢プリンスホテルスキー場: 子どもリフト無料・無料シャトルバスで行く",
+      "lat": 36.33889,
+      "lng": 138.64444,
+      "categories": [
+        "東京から",
+        "日帰り"
+      ],
+      "place_id": "ChIJRybfDJzUHWARK46DdvT5pH8",
+      "address": "長野県軽井沢町",
+      "access": "北陸新幹線軽井沢駅南口から徒歩約10分、または無料シャトルバス（予約不要）で移動可能。",
+      "day_cost": "大人1日リフト券はシーズンにより8,000円から13,000円（窓口）。",
+      "summary": "軽井沢プリンスホテルスキー場は軽井沢駅から徒歩約10分、無料シャトルバスも利用できるスキー場です。小学生までの子どものリフト料金が無料で、プリンスホテル宿泊者は徒歩圏内に滞在し割引リフト券を購入できます。"
+    },
+    {
+      "id": "karuizawa_prince_ko",
+      "link": "/ski/karuizawa_prince_ko",
+      "order": 7,
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "lang": "ko",
+      "title": "가루이자와 프린스호텔: 초등학생까지 리프트 무료, 무료 셔틀",
+      "lat": 36.33889,
+      "lng": 138.64444,
+      "categories": [
+        "도쿄에서",
+        "당일치기"
+      ],
+      "place_id": "ChIJRybfDJzUHWARK46DdvT5pH8",
+      "address": "나가노현 가루이자와",
+      "access": "호쿠리쿠 신칸센 가루이자와역 남쪽 출구에서 택시로 약 2분 또는 걸어서 약 10분. 가루이자와 역과 스키장 사이에 예약 없이 탈 수 있는 무료 셔틀버스 운행.",
+      "day_cost": "어른 1일 리프트권은 시즌에 따라 8,000엔에서 13,000엔(창구)",
+      "summary": "초등학생까지의 모든 어린이는 언제나 리프트 요금이 무료이고, 신칸센 가루이자와 역과 스키장 사이를 예약 없이 탈 수 있는 무료 셔틀버스가 다니는 스키장입니다. 프린스호텔 숙박객이라면 걸어서 갈 수 있는 거리에 묵으면서 숙박객 전용 가격으로 리프트권을 살 수 있습니다."
     }
   ]
 }
