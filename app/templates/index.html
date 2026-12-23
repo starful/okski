@@ -1,0 +1,22 @@
+{% extends 'base.html' %}{% from '_cards.html' import guide_card, resort_card %}
+{% block main %}
+<main>
+    <section class="map-section"><div id="map" data-map-id="{{ site.maps_id }}" role="region" aria-label="스키장 지도"></div></section>
+    <div class="content-wrapper">
+        <div class="intro-box">
+            <h1>{{ site.emoji }} {{ site.tagline }}</h1>
+            <p>신칸센역에서 몇 분인지, 버스는 몇 시인지, 하루에 얼마인지 공식 자료로 확인했습니다.</p>
+        </div>
+        <section class="guide-highlight-section">
+            <h2 class="guide-section-title">📖 일본 스키 여행 가이드</h2>
+            <div class="onsen-grid">{% for g in guides %}{{ guide_card(g) }}{% endfor %}</div>
+            <div class="view-all-container"><a href="/guide" class="btn-view-all">가이드 전체보기</a></div>
+        </section>
+        <section id="list-section">
+            <h2 class="list-title">{{ site.emoji }} 스키장</h2>
+            <div id="item-list" class="onsen-grid">{% for r in resorts %}{{ resort_card(r) }}{% endfor %}</div>
+        </section>
+    </div>
+</main>
+{% endblock %}
+{% block scripts %}<script src="/static/js/main.js"></script>{% endblock %}

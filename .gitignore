@@ -1,0 +1,17 @@
+.env*
+!.env.example
+*.json.key
+*firebase*.json
+*credentials*.json
+*.pem
+*service-account*.json
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.log
+*.db
+*.sqlite3
+.DS_Store
+Icon?
+tmp/

@@ -1,0 +1,15 @@
+{# 구글 플레이스 사진 자리. n은 그 장소의 몇 번째 가로 사진인지(0부터). 채우는 일은 photos.js가 한다 #}
+{% macro place_photo(place_id, name, n=0, cls='card-thumb', links=false) %}<figure class="place-photo{% if links %} detail-photo{% endif %}" data-place-id="{{ place_id }}" data-n="{{ n }}" data-alt="{{ name }}"{% if links %} data-links="1"{% endif %}><div class="{{ cls }}"></div></figure>{% endmacro %}
+{% macro guide_card(g) %}<a href="/guide/{{ g.id }}" class="onsen-card guide-card">
+    {{ place_photo(g.photo.place_id, g.photo.name, g.photo.n) }}
+    <div class="card-content"><h3 class="card-title">{{ g.title }}</h3><p class="card-summary">{{ g.summary }}</p></div>
+</a>{% endmacro %}
+{% macro resort_card(r) %}<a href="{{ r.link }}" class="onsen-card" data-themes="{{ r.categories|join('|') }}">
+    {{ place_photo(r.place_id, r.title.split(':')[0]) }}
+    <div class="card-content">
+        <div class="card-meta">📍 {{ r.address }}</div>
+        <h3 class="card-title">{{ r.title }}</h3>
+        <p class="card-summary">{{ r.summary }}</p>
+        <ul class="card-facts"><li>🚉 {{ r.access }}</li><li>💴 {{ r.day_cost }}</li></ul>
+    </div>
+</a>{% endmacro %}

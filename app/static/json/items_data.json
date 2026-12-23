@@ -1,0 +1,110 @@
+{
+  "last_updated": "2026-12-23",
+  "total_count": 5,
+  "resorts": [
+    {
+      "id": "gala_yuzawa_ko",
+      "link": "/ski/gala_yuzawa_ko",
+      "order": 1,
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "lang": "ko",
+      "title": "갈라유자와 스키장: 도쿄 당일치기 가는 법과 비용",
+      "lat": 36.94973,
+      "lng": 138.77851,
+      "categories": [
+        "도쿄에서",
+        "당일치기"
+      ],
+      "place_id": "ChIJZ4VvngICHmARruVyAl-293s",
+      "address": "니가타현 유자와",
+      "access": "도쿄역에서 신칸센 최단 약 71분",
+      "day_cost": "리프트 7,000엔",
+      "summary": "신칸센역에서 곤돌라로 바로 이어집니다. 빈손으로 갔을 때 드는 돈과 셔틀 이용법을 정리했습니다."
+    },
+    {
+      "id": "nozawa_onsen_ko",
+      "link": "/ski/nozawa_onsen_ko",
+      "order": 2,
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "lang": "ko",
+      "title": "노자와온천 스키장: 이야마역 버스 시간과 요금",
+      "lat": 36.91722,
+      "lng": 138.46402,
+      "categories": [
+        "도쿄에서",
+        "온천 마을",
+        "야간 스키"
+      ],
+      "place_id": "ChIJE85WkikF9l8Rug1Tuxidh5M",
+      "address": "나가노현 노자와온천",
+      "access": "이야마역에서 버스 약 25분",
+      "day_cost": "버스 왕복 + 리프트 9,000엔",
+      "summary": "온천 마을에서 묵으며 타는 스키장입니다. 겨울 버스 시간표와 헷갈리기 쉬운 역 이름을 정리했습니다."
+    },
+    {
+      "id": "hakuba_happo_one_ko",
+      "link": "/ski/hakuba_happo_one_ko",
+      "order": 3,
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "lang": "ko",
+      "title": "하쿠바 핫포오네: 나가노역 버스 시간과 비용",
+      "lat": 36.70356,
+      "lng": 137.82262,
+      "categories": [
+        "도쿄에서",
+        "초보 구역"
+      ],
+      "place_id": "ChIJnSNvHAnO918RR59j-Pg3h7o",
+      "address": "나가노현 하쿠바",
+      "access": "나가노역에서 버스 약 70분",
+      "day_cost": "버스 왕복 + 리프트 16,800엔",
+      "summary": "이틀 이상 탈 때 어울리는 큰 산입니다. 예약 없이 타는 버스와 돌아오는 막차 시간을 정리했습니다."
+    },
+    {
+      "id": "sapporo_teine_ko",
+      "link": "/ski/sapporo_teine_ko",
+      "order": 4,
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "lang": "ko",
+      "title": "삿포로 테이네: 전철과 버스로 가는 법",
+      "lat": 43.0867,
+      "lng": 141.20421,
+      "categories": [
+        "삿포로에서",
+        "당일치기",
+        "야간 스키",
+        "초보 구역"
+      ],
+      "place_id": "ChIJhVfIxHfYCl8RZ_SYKZXVM5E",
+      "address": "홋카이도 삿포로",
+      "access": "삿포로역에서 전철 11분 + 버스 16분",
+      "day_cost": "교통 왕복 + 리프트 11,520엔",
+      "summary": "예약 없이 삿포로역에서 갈 수 있고 밤 8시까지 탈 수 있습니다. 내릴 정류장 고르는 법을 정리했습니다."
+    },
+    {
+      "id": "sapporo_kokusai_ko",
+      "link": "/ski/sapporo_kokusai_ko",
+      "order": 5,
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "lang": "ko",
+      "title": "삿포로 국제 스키장: 예약 버스로 가는 법",
+      "lat": 43.07301,
+      "lng": 141.07024,
+      "categories": [
+        "삿포로에서",
+        "당일치기",
+        "초보 구역"
+      ],
+      "place_id": "ChIJOSclPs7bCl8REMJOyvKws-o",
+      "address": "홋카이도 삿포로 조잔케이",
+      "access": "삿포로역에서 예약 버스 1시간 37분",
+      "day_cost": "버스 + 리프트 묶음 9,800엔",
+      "summary": "왕복 버스와 1일권을 묶은 표가 쌉니다. 예약 마감 시간과 돌아오는 버스를 정리했습니다."
+    }
+  ]
+}

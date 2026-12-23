@@ -1,0 +1,19 @@
+<header>
+    <div class="container">
+        <div class="header-top">
+            <div class="header-left"><a href="/guide" class="nav-guide-link">📖 가이드</a></div>
+            <a href="/" class="logo" aria-label="{{ site.site_name }} 첫 화면">
+                <img src="/static/images/logo.svg" alt="{{ site.site_name }}" class="logo-img">
+            </a>
+        </div>
+        {% if path == '/' %}
+        <div class="theme-filter-buttons" role="group" aria-label="스키장 고르기">
+            {% for btn in site.filter_buttons %}
+            <button type="button" class="theme-button {% if loop.first %}active{% endif %}" data-theme="{{ btn.theme }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">
+                {{ btn.label }} <span class="count-badge">{{ counts[btn.theme] }}</span>
+            </button>
+            {% endfor %}
+        </div>
+        {% endif %}
+    </div>
+</header>

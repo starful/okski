@@ -1,0 +1,23 @@
+{% extends 'base.html' %}{% from '_cards.html' import resort_card, place_photo %}
+{% block title %}{{ post.title }} | {{ site.site_name }}{% endblock %}
+{% block description %}{{ post.summary }}{% endblock %}
+{% block ogtype %}article{% endblock %}
+{% block head %}<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":site.schema_type,"name":post.title.split(":")[0],"description":post.summary,"url":site.site_url ~ path,"address":{"@type":"PostalAddress","addressLocality":post.address,"addressCountry":"JP"},"geo":{"@type":"GeoCoordinates","latitude":post.lat,"longitude":post.lng}}|tojson }}</script>{% endblock %}
+{% block main %}
+<main>
+<article class="detail-container">
+    <div class="detail-header">
+        <div class="detail-meta"><span>📍 {{ post.address }}</span> <span>🏷️ {{ post.categories|join(' · ') }}</span></div>
+        <h1 class="detail-title">{{ post.title }}</h1>
+        <p class="checked">요금·시간 확인: {{ post.checked }}</p>
+    </div>
+    {{ place_photo(post.place_id, post.title.split(':')[0], 0, 'detail-img', true) }}
+    <dl class="fact-box"><div><dt>가는 길</dt><dd>{{ post.access }}</dd></div><div><dt>어른 하루 비용</dt><dd>{{ post.day_cost }}</dd></div></dl>
+    <div class="detail-content">{{ content|safe }}</div>
+    {% include '_sources.html' %}
+    <section class="related"><h2>함께 읽기 좋은 가이드</h2><ul>{% for g in guides %}<li><a href="/guide/{{ g.id }}">{{ g.title }}</a></li>{% endfor %}</ul></section>
+    <section class="related"><h2>다른 스키장</h2><div class="onsen-grid">{% for r in others %}{{ resort_card(r) }}{% endfor %}</div></section>
+    <div class="back-row"><a href="/" class="back-btn">🗺️ 지도로 돌아가기</a></div>
+</article>
+</main>
+{% endblock %}
