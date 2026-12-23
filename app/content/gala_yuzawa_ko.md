@@ -1,4 +1,6 @@
 ---
+youtube_id: 7QdV8K7Gz8c
+
 lang: ko
 title: "갈라유자와 스키장: 도쿄 당일치기 가는 법과 비용"
 order: 1

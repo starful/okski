@@ -1,4 +1,6 @@
 ---
+youtube_id: 7QdV8K7Gz8c
+
 lang: ja
 title: "GALA湯沢スキー場: 東京から日帰りの行き方と費用"
 order: 1
