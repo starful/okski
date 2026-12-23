@@ -1,0 +1,8 @@
+{% extends 'base.html' %}
+{% block title %}{{ t.terms }} | {{ site.site_name }}{% endblock %}
+{% block description %}{{ t.terms_desc }}{% endblock %}
+{% block main %}
+<main><article class="detail-container"><h1 class="detail-title">{{ t.terms }}</h1><div class="detail-content legal">
+{% include 'legal/terms_' ~ lang ~ '.html' %}
+</div></article></main>
+{% endblock %}

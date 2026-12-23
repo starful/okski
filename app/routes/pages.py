@@ -1,4 +1,4 @@
-"""첫 화면, 소개, 개인정보."""
+"""첫 화면, 소개, 개인정보, 이용약관."""
 
 from __future__ import annotations
 
@@ -27,3 +27,8 @@ def about():
 @pages_bp.get("/privacy")
 def privacy():
     return page("privacy.html", "/privacy")
+
+
+@pages_bp.get("/terms")
+def terms():
+    return page("terms.html", "/terms")

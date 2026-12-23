@@ -10,7 +10,7 @@ import app.routes.ski as ski_routes  # noqa: E402
 import build_data  # noqa: E402
 
 c = site.app.test_client()
-PAGES = [site.page_url(p, lang) for p in ("/", "/guide", "/about", "/privacy") for lang in site.LANGS] + [r["link"] for r in site.RESORTS] + [f"/guide/{g['id']}" for g in site.GUIDES]
+PAGES = [site.page_url(p, lang) for p in ("/", "/guide", "/about", "/privacy", "/terms") for lang in site.LANGS] + [r["link"] for r in site.RESORTS] + [f"/guide/{g['id']}" for g in site.GUIDES]
 
 
 def test_pages():
