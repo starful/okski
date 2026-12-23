@@ -112,7 +112,7 @@ def test_maps_key_comes_only_from_environment(monkeypatch):
 
 def test_place_photos_are_never_stored():
     data = json.loads((ROOT / "app/static/json/items_data.json").read_text())
-    ids = [r["place_id"] for r in data["resorts"]]
+    ids = [r["place_id"] for r in data["resorts"] if r["lang"] == "ko"]
     assert len(set(ids)) == len(ids) and all(i.startswith("ChIJ") for i in ids)
     home = c.get("/").text
     assert all(f'data-place-id="{i}"' in home for i in ids)

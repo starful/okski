@@ -60,6 +60,7 @@ def render_md(folder, doc_id):
     post = frontmatter.load(path)
     html = markdown.markdown(post.content, extensions=["tables", "sane_lists"])
     html = html.replace("<table>", '<div class="table-wrap"><table>').replace("</table>", "</table></div>")
+    html = re.sub(r"\d[\d,]*円", r'<span class="price">\g<0></span>', html)  # 일본어는 숫자와 円 사이에서도 줄이 바뀐다
     return {**post.metadata, "id": doc_id}, html
 
 

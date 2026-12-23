@@ -1,6 +1,6 @@
 # OK Ski
 
-차 없이 가는 일본 스키장 지도와 가이드. 한국어 사이트. 주소는 [okski.net](https://okski.net).
+차 없이 가는 일본 스키장 지도와 가이드. 한국어, 영어, 일본어 사이트. 주소는 [okski.net](https://okski.net).
 
 이 사이트의 개발 정보는 이 README에만 모은다.
 
@@ -37,8 +37,9 @@ http://localhost:8080 을 연다. `run_local.py`는 Secret Manager에서 지도 
 app/
   __init__.py                    화면과 주소
   config.py                      이름, 필터, 다른 OK 사이트 링크
-  content/<id>.md                스키장 글
-  content/guides/<id>.md         가이드
+  i18n.py                        화면 문구 (ko, en, ja)
+  content/<id>_<lang>.md         스키장 글
+  content/guides/<id>_<lang>.md  가이드
   static/json/items_data.json    build_data.py가 만든 지도 데이터
   static/js/main.js              지도와 필터
   static/js/photos.js            구글 사진 불러오기
@@ -53,17 +54,25 @@ tests/
 | 주소 | 내용 |
 |---|---|
 | `/` | 지도, 필터, 목록 |
-| `/ski/<id>` | 스키장 |
-| `/guide`, `/guide/<id>` | 가이드 |
+| `/ski/<id>_<lang>` | 스키장 |
+| `/guide`, `/guide/<id>_<lang>` | 가이드 |
 | `/about`, `/privacy` | 소개, 개인정보 |
 | `/api/resorts` | 지도 데이터 |
 | `/sitemap.xml`, `/robots.txt` | 검색 로봇용 |
+
+## 언어
+
+- 글 하나는 `_ko`, `_en`, `_ja` 파일 3개다. 파일 이름의 언어와 `lang`이 같아야 한다.
+- 홈, 가이드 목록, 소개, 개인정보는 한국어가 기본이고 영어와 일본어는 `?lang=en`, `?lang=ja`를 붙인다.
+- 언어 버튼, hreflang, 사이트맵은 있는 파일을 보고 저절로 만들어진다.
+- 한 줄씩 옮기지 않고 그 언어 독자에게 맞게 쓴다. `place_id`, 좌표, `order`, `photo_n`, `date`, `checked`, `youtube_id`는 세 언어가 같아야 한다.
+- 글 안의 사이트 링크는 같은 언어 글로 건다. 화면 문구를 더할 때는 `i18n.py`의 세 언어에 같은 이름으로 넣는다.
 
 ## 글 형식
 
 스키장 글에는 `lang`, `title`, `lat`, `lng`, `categories`, `place_id`, `address`, `access`, `day_cost`, `summary`, `date`, `checked`, `sources`가 모두 있어야 한다. 하나라도 없으면 `build_data.py`가 멈춘다. `order`는 목록 순서다.
 
-가이드 표지는 `photo_resort`(스키장 id)와 `photo_n`(몇 번째 가로 사진)으로 고른다. `categories` 값은 `app/config.py`의 필터 이름과 같아야 한다. 글을 고치면 `build_data.py`를 다시 돌린다.
+가이드 표지는 `photo_resort`(스키장 id)와 `photo_n`(몇 번째 가로 사진)으로 고른다. `photo_resort` 끝에는 가이드와 같은 언어를 붙인다. `categories`는 `app/config.py`에 있는 그 언어의 이름을 쓴다. 글을 고치면 `build_data.py`를 다시 돌린다.
 
 ## 글 규칙
 

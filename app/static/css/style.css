@@ -345,4 +345,13 @@ div.card-thumb, div.detail-img { aspect-ratio: 16 / 9; height: auto; background:
 /* 언어 */
 html[lang="ja"] body { word-break: normal; line-break: strict; font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", "Yu Gothic", sans-serif; }
 html[lang="en"] body { word-break: normal; }
-@media (max-width: 768px) { .lang-selector { right: 0; gap: 3px; } .lang-btn { padding: 4px 7px; font-size: 0.72rem; } }
+.price { white-space: nowrap; }
+@media (max-width: 768px) {
+    /* 가이드, 로고, 언어를 한 줄에 겹치지 않게 놓는다 */
+    .header-top { justify-content: space-between; height: 64px; }
+    .header-left, .lang-selector { position: static; }
+    .logo-img { height: 46px; }
+    .nav-guide-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    .lang-selector { gap: 3px; }
+    .lang-btn { padding: 6px 8px; font-size: 0.75rem; }
+}

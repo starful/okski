@@ -3,6 +3,46 @@
   "total_count": 5,
   "resorts": [
     {
+      "id": "gala_yuzawa_en",
+      "link": "/ski/gala_yuzawa_en",
+      "order": 1,
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "lang": "en",
+      "title": "GALA Yuzawa: Day Trip from Tokyo, Access and Costs",
+      "lat": 36.94973,
+      "lng": 138.77851,
+      "categories": [
+        "From Tokyo",
+        "Day trip"
+      ],
+      "place_id": "ChIJZ4VvngICHmARruVyAl-293s",
+      "address": "Yuzawa, Niigata",
+      "access": "About 71 min by bullet train from Tokyo",
+      "day_cost": "Lift ticket 7,000 yen",
+      "summary": "The gondola starts inside a bullet train station. What a day costs if you rent everything, and how the shuttle works."
+    },
+    {
+      "id": "gala_yuzawa_ja",
+      "link": "/ski/gala_yuzawa_ja",
+      "order": 1,
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "lang": "ja",
+      "title": "GALA湯沢スキー場: 東京から日帰りの行き方と費用",
+      "lat": 36.94973,
+      "lng": 138.77851,
+      "categories": [
+        "東京から",
+        "日帰り"
+      ],
+      "place_id": "ChIJZ4VvngICHmARruVyAl-293s",
+      "address": "新潟県湯沢町",
+      "access": "東京駅から新幹線で最速約71分",
+      "day_cost": "リフト券 7,000円",
+      "summary": "新幹線の駅からそのままゴンドラに乗れます。手ぶらで行ったときの費用と、シャトルバスの使い方をまとめました。"
+    },
+    {
       "id": "gala_yuzawa_ko",
       "link": "/ski/gala_yuzawa_ko",
       "order": 1,
@@ -21,6 +61,48 @@
       "access": "도쿄역에서 신칸센 최단 약 71분",
       "day_cost": "리프트 7,000엔",
       "summary": "신칸센역에서 곤돌라로 바로 이어집니다. 빈손으로 갔을 때 드는 돈과 셔틀 이용법을 정리했습니다."
+    },
+    {
+      "id": "nozawa_onsen_en",
+      "link": "/ski/nozawa_onsen_en",
+      "order": 2,
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "lang": "en",
+      "title": "Nozawa Onsen: Bus Times from Iiyama and Lift Prices",
+      "lat": 36.91722,
+      "lng": 138.46402,
+      "categories": [
+        "From Tokyo",
+        "Hot spring village",
+        "Night skiing"
+      ],
+      "place_id": "ChIJE85WkikF9l8Rug1Tuxidh5M",
+      "address": "Nozawa Onsen, Nagano",
+      "access": "About 25 min by bus from Iiyama Station",
+      "day_cost": "Return bus + lift ticket 9,000 yen",
+      "summary": "A ski resort in a hot spring village. The winter bus timetable, the station name that misleads visitors, and lessons in English."
+    },
+    {
+      "id": "nozawa_onsen_ja",
+      "link": "/ski/nozawa_onsen_ja",
+      "order": 2,
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "lang": "ja",
+      "title": "野沢温泉スキー場: 飯山駅からのバス時刻と料金",
+      "lat": 36.91722,
+      "lng": 138.46402,
+      "categories": [
+        "東京から",
+        "温泉街",
+        "ナイター"
+      ],
+      "place_id": "ChIJE85WkikF9l8Rug1Tuxidh5M",
+      "address": "長野県野沢温泉村",
+      "access": "飯山駅からバス約25分",
+      "day_cost": "バス往復 + リフト券 9,000円",
+      "summary": "温泉街に泊まって滑るスキー場です。冬のバス時刻表と、間違えやすい駅名、レンタル料金をまとめました。"
     },
     {
       "id": "nozawa_onsen_ko",
@@ -44,6 +126,46 @@
       "summary": "온천 마을에서 묵으며 타는 스키장입니다. 겨울 버스 시간표와 헷갈리기 쉬운 역 이름을 정리했습니다."
     },
     {
+      "id": "hakuba_happo_one_en",
+      "link": "/ski/hakuba_happo_one_en",
+      "order": 3,
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "lang": "en",
+      "title": "Hakuba Happo-one: Bus from Nagano, Times and Costs",
+      "lat": 36.70356,
+      "lng": 137.82262,
+      "categories": [
+        "From Tokyo",
+        "Beginner area"
+      ],
+      "place_id": "ChIJnSNvHAnO918RR59j-Pg3h7o",
+      "address": "Hakuba, Nagano",
+      "access": "About 70 min by bus from Nagano Station",
+      "day_cost": "Return bus + lift ticket 16,800 yen",
+      "summary": "A big mountain that suits two days or more. Buses you can take without booking, and the last one back."
+    },
+    {
+      "id": "hakuba_happo_one_ja",
+      "link": "/ski/hakuba_happo_one_ja",
+      "order": 3,
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "lang": "ja",
+      "title": "白馬八方尾根スキー場: 長野駅からのバス時刻と費用",
+      "lat": 36.70356,
+      "lng": 137.82262,
+      "categories": [
+        "東京から",
+        "初心者エリア"
+      ],
+      "place_id": "ChIJnSNvHAnO918RR59j-Pg3h7o",
+      "address": "長野県白馬村",
+      "access": "長野駅からバス約70分",
+      "day_cost": "バス往復 + リフト券 16,800円",
+      "summary": "2日以上滑るときに向く大きな山です。予約なしで乗れるバスと、帰りの最終便をまとめました。"
+    },
+    {
       "id": "hakuba_happo_one_ko",
       "link": "/ski/hakuba_happo_one_ko",
       "order": 3,
@@ -62,6 +184,50 @@
       "access": "나가노역에서 버스 약 70분",
       "day_cost": "버스 왕복 + 리프트 16,800엔",
       "summary": "이틀 이상 탈 때 어울리는 큰 산입니다. 예약 없이 타는 버스와 돌아오는 막차 시간을 정리했습니다."
+    },
+    {
+      "id": "sapporo_teine_en",
+      "link": "/ski/sapporo_teine_en",
+      "order": 4,
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "lang": "en",
+      "title": "Sapporo Teine: How to Get There by Train and Bus",
+      "lat": 43.0867,
+      "lng": 141.20421,
+      "categories": [
+        "From Sapporo",
+        "Day trip",
+        "Night skiing",
+        "Beginner area"
+      ],
+      "place_id": "ChIJhVfIxHfYCl8RZ_SYKZXVM5E",
+      "address": "Sapporo, Hokkaido",
+      "access": "11 min by train + 16 min by bus from Sapporo",
+      "day_cost": "Return trip + lift ticket 11,520 yen",
+      "summary": "Reach it from Sapporo without a booking and ski until 8 p.m. Which stop to get off at, and lessons in English."
+    },
+    {
+      "id": "sapporo_teine_ja",
+      "link": "/ski/sapporo_teine_ja",
+      "order": 4,
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "lang": "ja",
+      "title": "サッポロテイネ: 電車とバスでの行き方",
+      "lat": 43.0867,
+      "lng": 141.20421,
+      "categories": [
+        "札幌から",
+        "日帰り",
+        "ナイター",
+        "初心者エリア"
+      ],
+      "place_id": "ChIJhVfIxHfYCl8RZ_SYKZXVM5E",
+      "address": "北海道札幌市",
+      "access": "札幌駅から電車11分 + バス16分",
+      "day_cost": "交通費往復 + リフト券 11,520円",
+      "summary": "札幌駅から予約なしで行けて、夜8時まで滑れます。降りる停留所の選び方をまとめました。"
     },
     {
       "id": "sapporo_teine_ko",
@@ -84,6 +250,48 @@
       "access": "삿포로역에서 전철 11분 + 버스 16분",
       "day_cost": "교통 왕복 + 리프트 11,520엔",
       "summary": "예약 없이 삿포로역에서 갈 수 있고 밤 8시까지 탈 수 있습니다. 내릴 정류장 고르는 법을 정리했습니다."
+    },
+    {
+      "id": "sapporo_kokusai_en",
+      "link": "/ski/sapporo_kokusai_en",
+      "order": 5,
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "lang": "en",
+      "title": "Sapporo Kokusai: Taking the Reserved Ski Bus",
+      "lat": 43.07301,
+      "lng": 141.07024,
+      "categories": [
+        "From Sapporo",
+        "Day trip",
+        "Beginner area"
+      ],
+      "place_id": "ChIJOSclPs7bCl8REMJOyvKws-o",
+      "address": "Jozankei, Sapporo, Hokkaido",
+      "access": "1 hr 37 min by reserved bus from Sapporo",
+      "day_cost": "Bus + lift package 9,800 yen",
+      "summary": "The bus and lift package is the cheapest way in. Booking deadlines in English, and why to reserve the return."
+    },
+    {
+      "id": "sapporo_kokusai_ja",
+      "link": "/ski/sapporo_kokusai_ja",
+      "order": 5,
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "lang": "ja",
+      "title": "札幌国際スキー場: 予約制バスでの行き方",
+      "lat": 43.07301,
+      "lng": 141.07024,
+      "categories": [
+        "札幌から",
+        "日帰り",
+        "初心者エリア"
+      ],
+      "place_id": "ChIJOSclPs7bCl8REMJOyvKws-o",
+      "address": "北海道札幌市定山渓",
+      "access": "札幌駅から予約制バスで1時間37分",
+      "day_cost": "バス + リフト券パック 9,800円",
+      "summary": "往復バスと1日券のパックが割安です。予約の締め切りと、帰りのバスの注意点をまとめました。"
     },
     {
       "id": "sapporo_kokusai_ko",
