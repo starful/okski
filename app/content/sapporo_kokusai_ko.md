@@ -1,4 +1,6 @@
 ---
+youtube_id: lQ8ZIP5fdz8
+
 lang: ko
 title: "삿포로 국제 스키장: 예약 버스로 가는 법"
 order: 5

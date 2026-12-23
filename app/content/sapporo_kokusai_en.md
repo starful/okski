@@ -1,4 +1,6 @@
 ---
+youtube_id: lQ8ZIP5fdz8
+
 lang: en
 title: "Sapporo Kokusai: Taking the Reserved Ski Bus"
 order: 5

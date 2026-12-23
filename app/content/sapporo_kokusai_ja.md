@@ -1,4 +1,6 @@
 ---
+youtube_id: lQ8ZIP5fdz8
+
 lang: ja
 title: "札幌国際スキー場: 予約制バスでの行き方"
 order: 5
