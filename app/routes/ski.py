@@ -13,6 +13,7 @@ from ..content_loader import (
     doc_alternates,
     in_lang,
     render_md,
+    share_context,
 )
 
 ski_bp = Blueprint("ski", __name__)
@@ -29,4 +30,5 @@ def item_detail(doc_id):
     lang = current_lang()
     others = [r for r in in_lang(RESORTS, lang) if r["id"] != doc_id][:3]
     return render_template("detail.html", path=f"/ski/{doc_id}", alternates=doc_alternates("/ski", RESORTS, doc_id),
-                           post=post, content=content, guides=in_lang(GUIDES, lang), others=others)
+                           post=post, content=content, guides=in_lang(GUIDES, lang), others=others,
+                           **share_context(doc_id, post["title"], f"/ski/{doc_id}", lang))

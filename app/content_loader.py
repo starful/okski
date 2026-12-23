@@ -100,3 +100,10 @@ def family_sites(lang):
 def page(template, path, **kw):
     """글이 아닌 화면. path는 대표 주소, alternates는 언어별 주소."""
     return render_template(template, path=page_url(path, current_lang()), alternates=page_alternates(path), **kw)
+
+
+def share_context(doc_id, title, path, lang):
+    """공유 버튼과 좋아요에 쓰는 값. 미리보기 전용 /card/ 화면이 없어 X에도 글 주소를 그대로 보낸다."""
+    url = SITE_CONFIG["site_url"] + path
+    return {"share_id": doc_id, "share_url": url, "share_url_x": url, "share_tweet": f"{title} | {SITE_CONFIG['site_name']}",
+            "share_lang": lang, "reaction_slug": doc_id, "reaction_lang": lang}

@@ -1,4 +1,6 @@
 # OKSki 설정. oktemplate/app/config.py와 같은 자리, 같은 역할.
+FAMILY_SITE_ID = "okski"  # like counts and the visit log are stored under this name
+
 SITE_CONFIG = {
     "project_name": "okski",
     "site_name": "OKSki",

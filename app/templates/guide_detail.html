@@ -13,6 +13,8 @@
     {{ place_photo(post.photo.place_id, post.photo.name, post.photo.n, 'detail-img', true) }}
     <div class="detail-content">{{ content|safe }}</div>
     {% include '_sources.html' %}
+    {% include 'partials/share_bar.html' %}
+    {% include 'partials/reactions.html' %}
     <section class="related"><h2>{{ t.by_resort }}</h2><ul>{% for r in resorts %}<li><a href="{{ r.link }}">{{ r.title }}</a></li>{% endfor %}</ul></section>
     <div class="back-row"><a href="{{ url('/') }}" class="back-btn">🗺️ {{ t.back_map }}</a></div>
 </article>
