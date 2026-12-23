@@ -6,6 +6,7 @@ from pathlib import Path
 ROOT = Path(__file__).parents[1]
 sys.path[:0] = [str(ROOT), str(ROOT / "script")]
 import app as site  # noqa: E402
+import app.routes.ski as ski_routes  # noqa: E402
 import build_data  # noqa: E402
 
 c = site.app.test_client()
@@ -126,8 +127,8 @@ def test_place_photos_are_never_stored():
 
 
 def test_video_shows_only_when_the_page_has_one(monkeypatch):
-    real = site.render_md
-    monkeypatch.setattr(site, "render_md", lambda *a: ({**real(*a)[0], "youtube_id": None}, real(*a)[1]))
+    real = ski_routes.render_md
+    monkeypatch.setattr(ski_routes, "render_md", lambda *a: ({**real(*a)[0], "youtube_id": None}, real(*a)[1]))
     assert "youtube-nocookie" not in c.get("/ski/gala_yuzawa_ko").text
-    monkeypatch.setattr(site, "render_md", lambda *a: ({**real(*a)[0], "youtube_id": "abcdefghijk"}, real(*a)[1]))
+    monkeypatch.setattr(ski_routes, "render_md", lambda *a: ({**real(*a)[0], "youtube_id": "abcdefghijk"}, real(*a)[1]))
     assert "youtube-nocookie.com/embed/abcdefghijk" in c.get("/ski/gala_yuzawa_ko").text
