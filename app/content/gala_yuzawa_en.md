@@ -1,4 +1,6 @@
 ---
+youtube_id: 7QdV8K7Gz8c
+
 lang: en
 title: "GALA Yuzawa: Day Trip from Tokyo, Access and Costs"
 order: 1
