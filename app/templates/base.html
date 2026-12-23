@@ -3,14 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{% block title %}{{ site.tagline }} | {{ site.site_name }}{% endblock %}</title>
-    <meta name="description" content="{% block description %}{{ site.description }}{% endblock %}">
+    <title>{% block title %}{{ t.tagline }} | {{ site.site_name }}{% endblock %}</title>
+    <meta name="description" content="{% block description %}{{ t.description }}{% endblock %}">
     {% if not live %}<meta name="robots" content="noindex">{% endif %}
     {% if path %}<link rel="canonical" href="{{ site.site_url }}{{ path }}">
     <meta property="og:url" content="{{ site.site_url }}{{ path }}">{% endif %}
+    {% if alternates|length > 1 %}{% for l, u in alternates.items() %}<link rel="alternate" hreflang="{{ l }}" href="{{ site.site_url }}{{ u }}">
+    {% endfor %}<link rel="alternate" hreflang="x-default" href="{{ site.site_url }}{{ alternates.en or alternates.ko }}">{% endif %}
     <meta property="og:type" content="{% block ogtype %}website{% endblock %}">
     <meta property="og:site_name" content="{{ site.site_name }}">
-    <meta property="og:locale" content="ko_KR">
+    <meta property="og:locale" content="{{ locales[lang] }}">
     <meta property="og:title" content="{{ self.title() }}">
     <meta property="og:description" content="{{ self.description() }}">
     <meta property="og:image" content="{{ site.site_url }}/static/images/og_image.png">
@@ -29,7 +31,7 @@
     {% include 'footer.html' %}
     <script src="/static/js/photos.js"></script>
     {% block scripts %}{% endblock %}
-    {% if maps_key and path %}<script async src="https://maps.googleapis.com/maps/api/js?key={{ maps_key }}&libraries=marker,places&loading=async&language=ko&region=JP&callback=mapsReady" onerror="mapsFailed()"></script>
+    {% if maps_key and path %}<script async src="https://maps.googleapis.com/maps/api/js?key={{ maps_key }}&libraries=marker,places&loading=async&language={{ lang }}&region=JP&callback=mapsReady" onerror="mapsFailed()"></script>
     {% else %}<script>mapsFailed();</script>{% endif %}
 </body>
 </html>

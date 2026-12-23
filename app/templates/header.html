@@ -1,16 +1,19 @@
 <header>
     <div class="container">
         <div class="header-top">
-            <div class="header-left"><a href="/guide" class="nav-guide-link">📖 가이드</a></div>
-            <a href="/" class="logo" aria-label="{{ site.site_name }} 첫 화면">
+            <div class="header-left"><a href="{{ url('/guide') }}" class="nav-guide-link">📖 {{ t.guides_nav }}</a></div>
+            <a href="{{ url('/') }}" class="logo" aria-label="{{ site.site_name }} {{ t.home }}">
                 <img src="/static/images/logo.svg" alt="{{ site.site_name }}" class="logo-img">
             </a>
+            <nav class="lang-selector" aria-label="{{ t.language }}">
+                {% for l in langs %}<a href="{{ alternates.get(l) or ('/' if l == site.default_lang else '/?lang=' ~ l) }}" hreflang="{{ l }}" lang="{{ l }}" class="lang-btn{% if l == lang %} active" aria-current="true{% endif %}">{{ l|upper }}</a>{% endfor %}
+            </nav>
         </div>
-        {% if path == '/' %}
-        <div class="theme-filter-buttons" role="group" aria-label="스키장 고르기">
-            {% for btn in site.filter_buttons %}
+        {% if buttons %}
+        <div class="theme-filter-buttons" role="group" aria-label="{{ t.pick }}">
+            {% for btn in buttons %}
             <button type="button" class="theme-button {% if loop.first %}active{% endif %}" data-theme="{{ btn.theme }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">
-                {{ btn.label }} <span class="count-badge">{{ counts[btn.theme] }}</span>
+                {{ btn.label }} <span class="count-badge">{{ btn.count }}</span>
             </button>
             {% endfor %}
         </div>

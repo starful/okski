@@ -1,13 +1,29 @@
 {% extends 'base.html' %}
-{% block title %}개인정보 처리방침 | {{ site.site_name }}{% endblock %}
-{% block description %}OKSki의 개인정보 처리방침입니다.{% endblock %}
+{% block title %}{{ t.privacy }} | {{ site.site_name }}{% endblock %}
+{% block description %}{{ t.privacy_desc }}{% endblock %}
 {% block main %}
-<main><article class="detail-container"><h1 class="detail-title">개인정보 처리방침</h1><div class="detail-content">
+<main><article class="detail-container"><h1 class="detail-title">{{ t.privacy }}</h1><div class="detail-content">
+{% if lang == 'en' %}
+<p>OKSki has no sign-up and no forms. We do not use advertising tools yet.</p>
+<h2>Visitor statistics</h2>
+<p>We use Google Analytics to see which articles are read. Google uses cookies to process information such as the pages you view, your device type and your approximate location. To opt out, block cookies in your browser or use <a href="https://tools.google.com/dlpage/gaoptout?hl=en" rel="noopener">Google's opt-out tool</a>.</p>
+<h2>External services</h2>
+<ul><li>The map and the resort photos are loaded from Google Maps, which means information such as your IP address is sent to Google. Using them is subject to the <a href="https://maps.google.com/help/terms_maps/" rel="noopener">Google Maps Additional Terms of Service</a> and the <a href="https://policies.google.com/privacy?hl=en" rel="noopener">Google Privacy Policy</a>.</li><li>Pages with a video load the player from YouTube.</li><li>The server may keep access logs needed to run the site.</li></ul>
+<h2>Changes</h2><p>If we start using advertising, we will update this page first.</p>
+{% elif lang == 'ja' %}
+<p>OKSkiには会員登録も入力フォームもありません。広告ツールもまだ使っていません。</p>
+<h2>アクセス解析</h2>
+<p>どの記事が読まれているかを知るために、Google アナリティクスを使っています。Cookieを利用して、見たページ、端末の種類、おおよその地域などの情報をGoogleが処理します。希望しない場合は、ブラウザでCookieを拒否するか、<a href="https://tools.google.com/dlpage/gaoptout?hl=ja" rel="noopener">Googleのオプトアウト用ツール</a>を使ってください。</p>
+<h2>外部サービス</h2>
+<ul><li>地図とスキー場の写真はGoogle マップから読み込みます。その際、IPアドレスなどの情報がGoogleに送られます。利用には<a href="https://maps.google.com/help/terms_maps/" rel="noopener">Google マップの追加利用規約</a>と<a href="https://policies.google.com/privacy?hl=ja" rel="noopener">Googleのプライバシーポリシー</a>が適用されます。</li><li>動画のあるページでは、YouTubeのプレーヤーを読み込みます。</li><li>サーバーには、運営に必要なアクセス記録が残ることがあります。</li></ul>
+<h2>変更するとき</h2><p>広告を使うことになった場合は、先にこのページを更新します。</p>
+{% else %}
 <p>OKSki에는 회원 가입이나 입력 양식이 없습니다. 광고 도구도 아직 쓰지 않습니다.</p>
 <h2>방문 통계</h2>
 <p>어떤 글을 많이 보는지 알기 위해 Google Analytics를 씁니다. 쿠키를 이용해 본 페이지, 기기 종류, 대략적인 지역 같은 정보를 Google이 처리합니다. 원하지 않으면 브라우저에서 쿠키를 막거나 <a href="https://tools.google.com/dlpage/gaoptout?hl=ko" rel="noopener">Google의 차단 도구</a>를 쓸 수 있습니다.</p>
 <h2>외부 서비스</h2>
-<ul><li>지도와 스키장 사진은 Google 지도에서 불러옵니다. 이때 접속 IP 같은 정보가 Google에 전달됩니다. 이 기능을 쓰면 <a href="https://maps.google.com/help/terms_maps/" rel="noopener">Google 지도 추가 서비스 약관</a>과 <a href="https://policies.google.com/privacy?hl=ko" rel="noopener">Google 개인정보처리방침</a>이 적용됩니다.</li><li>서버에는 운영에 필요한 접속 기록이 남을 수 있습니다.</li></ul>
+<ul><li>지도와 스키장 사진은 Google 지도에서 불러옵니다. 이때 접속 IP 같은 정보가 Google에 전달됩니다. 이 기능을 쓰면 <a href="https://maps.google.com/help/terms_maps/" rel="noopener">Google 지도 추가 서비스 약관</a>과 <a href="https://policies.google.com/privacy?hl=ko" rel="noopener">Google 개인정보처리방침</a>이 적용됩니다.</li><li>영상이 있는 글에서는 YouTube 재생기를 불러옵니다.</li><li>서버에는 운영에 필요한 접속 기록이 남을 수 있습니다.</li></ul>
 <h2>바뀔 때</h2><p>광고를 쓰게 되면 이 페이지를 먼저 고칩니다.</p>
+{% endif %}
 </div></article></main>
 {% endblock %}

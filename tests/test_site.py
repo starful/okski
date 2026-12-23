@@ -9,7 +9,7 @@ import app as site  # noqa: E402
 import build_data  # noqa: E402
 
 c = site.app.test_client()
-PAGES = ["/", "/guide", "/about", "/privacy"] + [r["link"] for r in site.RESORTS] + [f"/guide/{g['id']}" for g in site.GUIDES]
+PAGES = [site.page_url(p, lang) for p in ("/", "/guide", "/about", "/privacy") for lang in site.LANGS] + [r["link"] for r in site.RESORTS] + [f"/guide/{g['id']}" for g in site.GUIDES]
 
 
 def test_pages():
@@ -23,7 +23,7 @@ def test_pages():
 def test_internal_links_and_images_resolve():
     for p in PAGES:
         for url in set(re.findall(r'(?:href|src)="(/[^"]*)"', c.get(p).text)):
-            assert c.get(url).status_code == 200, (p, url)
+            assert c.get(url.replace("&amp;", "&")).status_code == 200, (p, url)
 
 
 def test_items_json_matches_markdown():
@@ -32,8 +32,45 @@ def test_items_json_matches_markdown():
 
 
 def test_every_filter_has_a_resort():
-    for b in site.SITE_CONFIG["filter_buttons"][1:]:
-        assert any(b["theme"] in r["categories"] for r in site.RESORTS), b
+    for lang in {r["lang"] for r in site.RESORTS}:
+        for b in site.filter_buttons(lang)[1:]:
+            assert any(b["theme"] in r["categories"] for r in site.in_lang(site.RESORTS, lang)), b
+
+
+def test_languages_share_the_same_facts():
+    """같은 글의 언어별 파일은 위치, 사진, 날짜가 같고 categories는 같은 줄의 이름을 같은 순서로 쓴다."""
+    order = {lang: [x[lang] for x in site.SITE_CONFIG["categories"]] for lang in site.LANGS}
+    seen = {}
+    for folder in (site.CONTENT_DIR, site.GUIDE_DIR):
+        for path in sorted(folder.glob("*.md")):
+            m = site.frontmatter.load(path).metadata
+            base, lang = site.DOC_ID.fullmatch(path.stem).groups()
+            assert m["lang"] == lang, path
+            same = [m.get(k) for k in ("lat", "lng", "order", "place_id", "photo_n", "date", "checked")]
+            same += [[order[lang].index(x) for x in m.get("categories", [])], (m.get("photo_resort") or "").removesuffix(f"_{lang}")]
+            assert seen.setdefault((folder, base), same) == same, path
+
+
+def test_language_links():
+    for p in PAGES:
+        t = c.get(p).text
+        lang = re.search(r'<html lang="(\w+)"', t)[1]
+        alts = dict(re.findall(r'hreflang="([\w-]+)" href="https://okski.net([^"]+)"', t))
+        if alts:
+            assert alts[lang] == p and alts["x-default"] == alts.get("en", alts.get("ko"))
+            for l, u in alts.items():
+                assert l == "x-default" or f'<html lang="{l}">' in c.get(u).text, (p, u)
+        if lang != "ko":  # 다른 언어 화면에 한글이 남지 않는다
+            assert not re.findall(r"[가-힣]+", t), p
+        for u in re.findall(r'href="(/(?:ski|guide)/\w+)"', re.sub(r'(?s)<nav class="lang-selector".*?</nav>', "", t)):
+            assert u.endswith(f"_{lang}"), (p, u)
+    r = c.get("/?lang=ko")
+    assert r.status_code == 301 and r.headers["Location"] == "/"
+    assert '<html lang="ko">' in c.get("/?lang=xx").text
+
+
+def test_every_language_has_the_same_text_keys():
+    assert len({frozenset(v) for v in site.T.values()}) == 1
 
 
 def test_noindex_until_live(monkeypatch):

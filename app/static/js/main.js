@@ -10,7 +10,7 @@ function popup(r) {
     add('info-box-title', r.title.split(':')[0]);
     add('info-box-address', `🚉 ${r.access}`);
     const a = document.createElement('a');
-    a.className = 'info-box-link'; a.href = r.link; a.textContent = '상세보기 →';
+    a.className = 'info-box-link'; a.href = r.link; a.textContent = TEXT.more;
     box.append(a);
     return box;
 }
@@ -34,12 +34,12 @@ function show(theme) {
 }
 
 function mapFailed() {
-    document.getElementById('map').innerHTML = '<p class="map-message">지도를 불러오지 못했습니다. 아래 목록을 이용해 주세요.</p>';
+    document.getElementById('map').innerHTML = `<p class="map-message">${TEXT.failed}</p>`;
 }
 
 async function initMap() {
     const el = document.getElementById('map');
-    const { resorts } = await (await fetch('/api/resorts')).json();
+    const { resorts } = await (await fetch(`/api/resorts?lang=${LANG}`)).json();
     map = new google.maps.Map(el, {
         center: { lat: 39.5, lng: 139.5 }, zoom: 6, maxZoom: 16, mapId: el.dataset.mapId,
         mapTypeControl: false, streetViewControl: false, fullscreenControl: false, gestureHandling: 'cooperative',

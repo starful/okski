@@ -341,3 +341,8 @@ div.card-thumb, div.detail-img { aspect-ratio: 16 / 9; height: auto; background:
 .detail-video { margin: 0 0 24px; }
 .detail-video iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 12px; background: #000; }
 .detail-video figcaption { margin-top: 8px; font-size: 0.9rem; }
+
+/* 언어 */
+html[lang="ja"] body { word-break: normal; line-break: strict; font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", "Yu Gothic", sans-serif; }
+html[lang="en"] body { word-break: normal; }
+@media (max-width: 768px) { .lang-selector { right: 0; gap: 3px; } .lang-btn { padding: 4px 7px; font-size: 0.72rem; } }
