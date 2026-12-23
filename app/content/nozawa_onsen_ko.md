@@ -1,4 +1,6 @@
 ---
+youtube_id: M5ecoHBFmls
+
 lang: ko
 title: "노자와온천 스키장: 이야마역 버스 시간과 요금"
 order: 2
