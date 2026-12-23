@@ -13,10 +13,11 @@ T = {
         "back_map": "지도로 돌아가기", "video": "영상", "video_open": "YouTube에서 열기",
         "family": "OK 시리즈 다른 사이트", "count": "스키장 {n}곳", "updated": "업데이트",
         "notice": "요금과 시간은 바뀔 수 있습니다. 출발 전에 공식 페이지를 확인하세요.",
-        "about": "소개", "privacy": "개인정보 처리방침",
+        "about": "소개", "privacy": "개인정보 처리방침", "terms": "이용약관", "contact": "문의",
         "nf_title": "페이지를 찾을 수 없습니다", "nf_text": "주소가 바뀌었거나 없는 페이지입니다.",
         "about_title": "OKSki 소개", "about_desc": "OKSki가 요금과 교통 정보를 확인하는 방법을 설명합니다.",
         "privacy_desc": "OKSki의 개인정보 처리방침입니다.",
+        "terms_desc": "OKSki를 이용할 때의 조건입니다. 정보의 확인, 스키장 안전, 저작권, 책임의 범위를 설명합니다.",
     },
     "en": {
         "tagline": "Japan Ski Resorts and How to Get There",
@@ -30,10 +31,11 @@ T = {
         "back_map": "Back to the map", "video": "video", "video_open": "Open on YouTube",
         "family": "More from the OK series", "count": "{n} ski resorts", "updated": "Updated",
         "notice": "Prices and times can change. Check the official page before you travel.",
-        "about": "About", "privacy": "Privacy",
+        "about": "About", "privacy": "Privacy", "terms": "Terms", "contact": "Contact",
         "nf_title": "Page not found", "nf_text": "This page has moved or does not exist.",
         "about_title": "About OKSki", "about_desc": "How OKSki checks its prices and transport information.",
         "privacy_desc": "The privacy policy of OKSki.",
+        "terms_desc": "The conditions for using OKSki: checking information, safety on snow, copyright and liability.",
     },
     "ja": {
         "tagline": "行き方までわかるスキー場案内",
@@ -47,10 +49,11 @@ T = {
         "back_map": "地図に戻る", "video": "の動画", "video_open": "YouTubeで開く",
         "family": "OKシリーズのほかのサイト", "count": "スキー場 {n}か所", "updated": "更新",
         "notice": "料金や時刻は変わることがあります。出発前に公式サイトで確認してください。",
-        "about": "このサイトについて", "privacy": "プライバシーポリシー",
+        "about": "このサイトについて", "privacy": "プライバシーポリシー", "terms": "利用規約", "contact": "お問い合わせ",
         "nf_title": "ページが見つかりません", "nf_text": "ページが移動したか、存在しません。",
         "about_title": "OKSkiについて", "about_desc": "OKSkiが料金と交通の情報を確かめる方法を説明します。",
         "privacy_desc": "OKSkiのプライバシーポリシーです。",
+        "terms_desc": "OKSkiの利用条件です。情報の確認、スキー場での安全、著作権、責任の範囲を説明します。",
     },
 }
 LOCALES = {"ko": "ko_KR", "en": "en_US", "ja": "ja_JP"}

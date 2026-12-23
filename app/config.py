@@ -29,5 +29,6 @@ SITE_CONFIG = {
         {"emoji": "⛳", "name": "OKCaddie", "url": "https://okcaddie.net/", "langs": ["en", "ko", "ja"],
          "desc": {"ko": "일본 골프장 지도", "en": "Golf course map", "ja": "ゴルフ場の地図"}},
     ],
+    "contact_url": "https://script.google.com/macros/s/AKfycbxpd0eFLhB3AaNW2nSGpGd6AB81ZeEGNcRvd6ntREoG8fD_tjIfdeW63VKMBee7GqEF/exec?site=okski",
     "footer_year": "2026",
 }

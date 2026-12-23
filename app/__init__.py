@@ -1,6 +1,6 @@
 """OKSki. oktemplate과 같은 구조: 지도 첫 화면, /ski/<id>_<lang> 상세, /guide 목록, /guide/<id>_<lang>.
 
-언어: 글은 파일 이름 끝의 언어를 따른다. 첫 화면, /guide, /about, /privacy는 ?lang=en, ?lang=ja이고 없으면 한국어다.
+언어: 글은 파일 이름 끝의 언어를 따른다. 첫 화면, /guide, /about, /privacy, /terms는 ?lang=en, ?lang=ja이고 없으면 한국어다.
 """
 import os
 from pathlib import Path
@@ -49,7 +49,7 @@ def shared():
 @app.before_request
 def one_url_per_page():
     """기본 언어를 ?lang으로 부르면 짧은 주소로 보낸다."""
-    if request.path in ("/", "/guide", "/about", "/privacy") and request.args.get("lang") == DEFAULT_LANG:
+    if request.path in ("/", "/guide", "/about", "/privacy", "/terms") and request.args.get("lang") == DEFAULT_LANG:
         rest = "&".join(p for p in request.query_string.decode().split("&") if p != f"lang={DEFAULT_LANG}")
         return redirect(request.path + (f"?{rest}" if rest else ""), 301)
 
