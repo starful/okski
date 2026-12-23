@@ -1,4 +1,6 @@
 ---
+youtube_id: duJlOh1MbNo
+
 lang: en
 title: "Hakuba Happo-one: Bus from Nagano, Times and Costs"
 order: 3

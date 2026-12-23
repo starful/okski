@@ -1,4 +1,6 @@
 ---
+youtube_id: duJlOh1MbNo
+
 lang: ja
 title: "白馬八方尾根スキー場: 長野駅からのバス時刻と費用"
 order: 3

@@ -1,4 +1,6 @@
 ---
+youtube_id: duJlOh1MbNo
+
 lang: ko
 title: "하쿠바 핫포오네: 나가노역 버스 시간과 비용"
 order: 3
