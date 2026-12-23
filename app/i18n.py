@@ -2,8 +2,8 @@
 
 T = {
     "ko": {
-        "tagline": "차 없이 가는 일본 스키장",
-        "description": "기차와 버스로 가는 일본 스키장 지도. 가는 법, 버스 시간, 리프트권 가격을 공식 자료로 확인해 정리합니다.",
+        "tagline": "가는 법까지 알려주는 일본 스키장",
+        "description": "일본 스키장 지도. 가는 법, 버스 시간, 리프트권 가격을 공식 자료로 확인해 정리합니다.",
         "intro": "신칸센역에서 몇 분인지, 버스는 몇 시인지, 하루에 얼마인지 공식 자료로 확인했습니다.",
         "guides": "일본 스키 여행 가이드", "guides_nav": "가이드", "guides_all": "가이드 전체보기",
         "guides_desc": "일본 스키장을 비교하고 고르는 데 도움이 되는 가이드 모음입니다.",
@@ -19,8 +19,8 @@ T = {
         "privacy_desc": "OKSki의 개인정보 처리방침입니다.",
     },
     "en": {
-        "tagline": "Japan Ski Resorts Without a Car",
-        "description": "A map of Japanese ski resorts you can reach by train and bus. Routes, bus times and lift ticket prices, checked against official sources.",
+        "tagline": "Japan Ski Resorts and How to Get There",
+        "description": "A map of ski resorts in Japan. Routes, bus times and lift ticket prices, checked against official sources.",
         "intro": "How far from the station, when the buses run and what a day costs, checked against official sources.",
         "guides": "Japan Ski Trip Guides", "guides_nav": "Guides", "guides_all": "See all guides",
         "guides_desc": "Guides that compare Japanese ski resorts you can reach by train and bus.",
@@ -36,10 +36,10 @@ T = {
         "privacy_desc": "The privacy policy of OKSki.",
     },
     "ja": {
-        "tagline": "車なしで行くスキー場",
-        "description": "電車とバスで行けるスキー場の地図。行き方、バスの時刻、リフト券の料金を公式情報で確かめてまとめています。",
+        "tagline": "行き方までわかるスキー場案内",
+        "description": "スキー場の地図。行き方、バスの時刻、リフト券の料金を公式情報で確かめてまとめています。",
         "intro": "駅から何分か、バスは何時か、1日いくらかかるかを、公式情報で確かめました。",
-        "guides": "車なしスキーのガイド", "guides_nav": "ガイド", "guides_all": "ガイドをすべて見る",
+        "guides": "スキー旅行ガイド", "guides_nav": "ガイド", "guides_all": "ガイドをすべて見る",
         "guides_desc": "電車とバスで行けるスキー場を比べて選ぶためのガイドです。",
         "resorts": "スキー場", "home": "トップページ", "pick": "スキー場を絞り込む", "map": "スキー場の地図", "language": "言語",
         "checked": "料金・時刻の確認日", "access": "行き方", "day_cost": "大人1日の費用", "sources": "確認した資料",
