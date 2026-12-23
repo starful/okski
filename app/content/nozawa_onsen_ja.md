@@ -1,4 +1,6 @@
 ---
+youtube_id: M5ecoHBFmls
+
 lang: ja
 title: "野沢温泉スキー場: 飯山駅からのバス時刻と料金"
 order: 2

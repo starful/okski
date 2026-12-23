@@ -1,4 +1,6 @@
 ---
+youtube_id: M5ecoHBFmls
+
 lang: en
 title: "Nozawa Onsen: Bus Times from Iiyama and Lift Prices"
 order: 2
