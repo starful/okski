@@ -1,4 +1,6 @@
 ---
+youtube_id: 3XkV0-exX-w
+
 lang: ko
 title: "삿포로 테이네: 전철과 버스로 가는 법"
 order: 4
