@@ -6,7 +6,7 @@
 
 ## 구성
 
-Python 3.13, Flask, Jinja, JavaScript, Google Maps. 콘텐츠용 데이터베이스는 없고 마크다운을 JSON으로 만든다. Cloud Run에서 돌아간다. 구조는 다른 OK 사이트와 같은 틀을 쓴다.
+Python 3.13, Flask, Jinja, JavaScript, Google Maps. 패키지 목록은 `requirements.in`, 고정한 버전은 `requirements.txt`에 있다. 콘텐츠용 데이터베이스는 없고 마크다운을 JSON으로 만든다. Cloud Run에서 돌아간다. 구조는 다른 OK 사이트와 같은 틀을 쓴다.
 
 ## 로컬에서 실행
 
