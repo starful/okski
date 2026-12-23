@@ -1,0 +1,7 @@
+# The packages this site uses. To upgrade, run:
+#   uv pip compile requirements.in -o requirements.txt --universal --python-version 3.13 --upgrade
+flask
+flask-compress
+gunicorn
+python-frontmatter
+markdown
