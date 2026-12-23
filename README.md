@@ -35,7 +35,9 @@ http://localhost:8080 을 연다. `run_local.py`는 Secret Manager에서 지도 
 
 ```text
 app/
-  __init__.py                    화면과 주소
+  __init__.py                    앱 만들기
+  content_loader.py              글, 지도 데이터, 언어별 주소
+  routes/                        화면과 주소
   config.py                      이름, 필터, 다른 OK 사이트 링크
   i18n.py                        화면 문구 (ko, en, ja)
   content/<id>_<lang>.md         스키장 글

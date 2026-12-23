@@ -1,0 +1,32 @@
+"""스키장 화면과 지도 데이터."""
+
+from __future__ import annotations
+
+from flask import Blueprint, jsonify, render_template
+
+from ..content_loader import (
+    CACHED_DATA,
+    CONTENT_DIR,
+    GUIDES,
+    RESORTS,
+    current_lang,
+    doc_alternates,
+    in_lang,
+    render_md,
+)
+
+ski_bp = Blueprint("ski", __name__)
+
+
+@ski_bp.get("/api/resorts")
+def api_resorts():
+    return jsonify({**CACHED_DATA, "resorts": in_lang(RESORTS, current_lang())})
+
+
+@ski_bp.get("/ski/<doc_id>")
+def item_detail(doc_id):
+    post, content = render_md(CONTENT_DIR, doc_id)
+    lang = current_lang()
+    others = [r for r in in_lang(RESORTS, lang) if r["id"] != doc_id][:3]
+    return render_template("detail.html", path=f"/ski/{doc_id}", alternates=doc_alternates("/ski", RESORTS, doc_id),
+                           post=post, content=content, guides=in_lang(GUIDES, lang), others=others)
