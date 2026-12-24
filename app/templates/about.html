@@ -1,8 +1,9 @@
 {% extends 'base.html' %}
+{% from '_article.html' import article_page %}
 {% block title %}{{ t.about_title }} | {{ site.site_name }}{% endblock %}
 {% block description %}{{ t.about_desc }}{% endblock %}
 {% block main %}
-<main><article class="detail-container"><h1 class="detail-title">{{ t.about_title }}</h1><div class="detail-content">
+{% call article_page(t.about_title) %}
 {% if lang == 'en' %}
 <p>OKSki is a guide to ski resorts in Japan that also shows you how to get there. We look at trains and buses first. If a resort is hard to reach without a car, its article says so clearly.</p>
 <h2>How we check information</h2>
@@ -22,5 +23,5 @@
 <h2>직접 다녀온 후기는 아닙니다</h2>
 <p>지금 있는 글은 공식 자료를 조사해 정리한 것이고, 글 작성에 AI를 사용합니다. 사진은 Google 지도에서 가져왔습니다. 눈 상태와 운행 여부는 매일 바뀌므로 출발 전에 공식 페이지를 다시 확인해 주세요.</p>
 {% endif %}
-</div></article></main>
+{% endcall %}
 {% endblock %}

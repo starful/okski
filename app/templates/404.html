@@ -1,2 +1,3 @@
-{% extends 'base.html' %}{% block title %}{{ t.nf_title }} | {{ site.site_name }}{% endblock %}
-{% block main %}<main class="detail-container"><h1 class="detail-title">{{ t.nf_title }}</h1><p>{{ t.nf_text }}</p><div class="back-row"><a href="{{ url('/') }}" class="back-btn">🗺️ {{ t.back_map }}</a></div></main>{% endblock %}
+{% extends 'base.html' %}{% from '_cards.html' import back_to_map with context %}
+{% block title %}{{ t.nf_title }} | {{ site.site_name }}{% endblock %}
+{% block main %}<main class="detail-container"><h1 class="detail-title">{{ t.nf_title }}</h1><p>{{ t.nf_text }}</p>{{ back_to_map() }}</main>{% endblock %}

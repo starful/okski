@@ -1,0 +1,1 @@
+{% macro article_page(title, content_class='detail-content') %}<main><article class="detail-container"><h1 class="detail-title">{{ title }}</h1><div class="{{ content_class }}">{{ caller() }}</div></article></main>{% endmacro %}

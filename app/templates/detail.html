@@ -1,4 +1,4 @@
-{% extends 'base.html' %}{% from '_cards.html' import resort_card, place_photo with context %}
+{% extends 'base.html' %}{% from '_cards.html' import resort_card, place_photo, checked_date, back_to_map with context %}
 {% block title %}{{ post.title }} | {{ site.site_name }}{% endblock %}
 {% block description %}{{ post.summary }}{% endblock %}
 {% block ogtype %}article{% endblock %}
@@ -9,7 +9,7 @@
     <div class="detail-header">
         <div class="detail-meta"><span>📍 {{ post.address }}</span> <span>🏷️ {{ post.categories|join(' · ') }}</span></div>
         <h1 class="detail-title">{{ post.title }}</h1>
-        <p class="checked">{{ t.checked }}: {{ post.checked }}</p>
+        {{ checked_date(post) }}
     </div>
     {{ place_photo(post.place_id, post.title.split(':')[0], 0, 'detail-img', true) }}
     <dl class="fact-box"><div><dt>{{ t.access }}</dt><dd>{{ post.access }}</dd></div><div><dt>{{ t.day_cost }}</dt><dd>{{ post.day_cost }}</dd></div></dl>
@@ -25,7 +25,7 @@
     {% include 'partials/reactions.html' %}
     <section class="related"><h2>{{ t.related_guides }}</h2><ul>{% for g in guides %}<li><a href="/guide/{{ g.id }}">{{ g.title }}</a></li>{% endfor %}</ul></section>
     <section class="related"><h2>{{ t.other_resorts }}</h2><div class="onsen-grid">{% for r in others %}{{ resort_card(r) }}{% endfor %}</div></section>
-    <div class="back-row"><a href="{{ url('/') }}" class="back-btn">🗺️ {{ t.back_map }}</a></div>
+    {{ back_to_map() }}
 </article>
 </main>
 {% endblock %}
