@@ -1,4 +1,4 @@
-{% extends 'base.html' %}{% from '_cards.html' import resort_card, place_photo %}
+{% extends 'base.html' %}{% from '_cards.html' import resort_card, place_photo with context %}
 {% block title %}{{ post.title }} | {{ site.site_name }}{% endblock %}
 {% block description %}{{ post.summary }}{% endblock %}
 {% block ogtype %}article{% endblock %}

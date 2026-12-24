@@ -1,4 +1,4 @@
-{% extends 'base.html' %}{% from '_cards.html' import guide_card, resort_card %}
+{% extends 'base.html' %}{% from '_cards.html' import guide_card, resort_card with context %}
 {% block main %}
 <main>
     <section class="map-section"><div id="map" data-map-id="{{ site.maps_id }}" role="region" aria-label="{{ t.map }}"></div></section>
@@ -19,4 +19,6 @@
     </div>
 </main>
 {% endblock %}
-{% block scripts %}<script src="/static/js/main.js"></script>{% endblock %}
+{% block scripts %}<script src="/static/js/main.js"></script>
+    {% if maps_key %}<script async src="https://maps.googleapis.com/maps/api/js?key={{ maps_key }}&libraries=marker&loading=async&language={{ lang }}&region=JP&callback=initMap" onerror="mapFailed()"></script>
+    {% else %}<script>mapFailed();</script>{% endif %}{% endblock %}

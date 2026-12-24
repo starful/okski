@@ -12,6 +12,7 @@ from ..content_loader import (
     current_lang,
     doc_alternates,
     in_lang,
+    photo_of,
     render_md,
     share_context,
 )
@@ -21,7 +22,8 @@ ski_bp = Blueprint("ski", __name__)
 
 @ski_bp.get("/api/resorts")
 def api_resorts():
-    return jsonify({**CACHED_DATA, "resorts": in_lang(RESORTS, current_lang())})
+    resorts = [{**r, "photo": photo_of(r["place_id"])} for r in in_lang(RESORTS, current_lang())]
+    return jsonify({**CACHED_DATA, "resorts": resorts})
 
 
 @ski_bp.get("/ski/<doc_id>")
