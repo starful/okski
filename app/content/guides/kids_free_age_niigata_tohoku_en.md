@@ -22,7 +22,7 @@ At Yuzawa Kogen Ski Resort, lift tickets are free only for children aged 3 and u
 
 ## Why do some preschoolers still get charged at Yuzawa Kogen?
 
-Many families assume "preschool age" means a free lift ticket, but at Yuzawa Kogen the free age cuts off at 3. A child who is 4, 5 or 6 years old and still in preschool is not covered by the free rule and needs the paid Kids ticket instead.
+Many families assume "preschool age" means a free lift ticket, but at Yuzawa Kogen the free age cuts off at 3. A child who is 4, 5 or 6 years old and still in preschool is not covered by the free rule and needs the paid Kids ticket instead. Elementary school children pay the child rate.
 
 ## Does the same free age apply to the ropeway at Yuzawa Kogen?
 
@@ -45,18 +45,18 @@ Source: [Naeba Ski Resort Official Lift Ticket Price List](https://www.princehot
 
 Not all children get the same deal. From the 2026-27 season, children aged 12 and under who live in the Tohoku region ride the lift free, as long as a guardian accompanies them. Children aged 12 and under from other regions are free only for the first child per paying adult; a second child and any further children cost 3,500 yen each, or 2,500 yen each during the Early and Spring seasons.
 
-## What does the free ticket at Appi Kogen actually cost?
+## Do I pay a deposit for the free ticket at Appi Kogen?
 
-Even when the lift itself is free, a ticket guarantee fee is charged at the ticket counter when the free children's ticket is issued.
+Yes. The free children's ticket is issued at the ticket counter in exchange for a 500 yen deposit. You get the deposit back when you return the card to the ticket counter after use.
 
-| Residence (age 12 and under) | 1st child | 2nd child onward | Extra fee |
+| Residence (age 12 and under) | 1st child | 2nd child onward | Refundable deposit |
 |---|---|---|---|
-| Tohoku resident | Free | Free | 500 yen ticket guarantee fee |
-| Other region resident | Free (1 free child per paying adult) | 3,500 yen (Early/Spring season: 2,500 yen) | 500 yen ticket guarantee fee |
+| Tohoku resident | Free | Free | 500 yen |
+| Other region resident | Free (1 free child per paying adult) | 3,500 yen (Early/Spring season: 2,500 yen) | 500 yen |
 
 Source: [Appi Kogen Snow Resort Official Ticket Price List](https://www.appi.co.jp/snow-mountain-resort/ticket/) · checked 2026-12-25
 
-For reference, the adult (age 13 and up) Blue Pass 1-day ticket at Appi Kogen during the 2026-27 Early Season, 12 December to 18 December 2026, costs 4,900 yen at the window.
+For reference, the adult (age 13 and up) Blue Pass 1-day ticket at Appi Kogen during the 2026-27 Regular Season, 19 December 2026 to 28 March 2027, costs 9,500 yen.
 
 ## Where can I check current lift prices and conditions?
 
