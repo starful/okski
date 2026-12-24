@@ -1,3 +1,4 @@
+import html
 import json
 import re
 import sys
@@ -111,19 +112,19 @@ def test_maps_key_comes_only_from_environment(monkeypatch):
             assert not re.search(r"AIza[0-9A-Za-z_-]{35}", f.read_text()), f
 
 
-def test_place_photos_are_never_stored():
+def test_every_page_shows_its_saved_photo_with_its_credit():
     data = json.loads((ROOT / "app/static/json/items_data.json").read_text())
     ids = [r["place_id"] for r in data["resorts"] if r["lang"] == "ko"]
     assert len(set(ids)) == len(ids) and all(i.startswith("ChIJ") for i in ids)
-    home = c.get("/").text
-    assert all(f'data-place-id="{i}"' in home for i in ids)
-    for r in data["resorts"]:
-        assert f'data-place-id="{r["place_id"]}" data-n="0"' in c.get(r["link"]).text
-    for g in site.GUIDES:
-        assert f'data-place-id="{g["photo"]["place_id"]}"' in c.get(f"/guide/{g['id']}").text
-    for f in (ROOT / "app").rglob("*"):
-        if f.is_file() and f.suffix in {".md", ".json", ".html"}:
-            assert "googleusercontent.com" not in f.read_text() and "/photos/" not in f.read_text(), f
+    pages = [(r["link"], r["place_id"], 0) for r in data["resorts"]] + [(f"/guide/{g['id']}", g["photo"]["place_id"], g["photo"]["n"]) for g in site.GUIDES]
+    home = html.unescape(c.get("/").text)
+    for path, place, n in pages:
+        photo, text = site.photo_of(place, n), html.unescape(c.get(path).text)
+        assert photo["url"].startswith("https://storage.googleapis.com/") and photo["url"] in text, path
+        assert photo["by"] and all(a["name"] in text and a["url"] in text for a in photo["by"]) and photo["maps"] in text, path
+        assert "maps.googleapis.com" not in text, path                    # 지도는 첫 화면에만 있다
+    assert all(site.photo_of(i)["url"] in home for i in ids)
+    assert all(r["photo"]["url"] for r in c.get("/api/resorts").get_json()["resorts"])
 
 
 def test_video_shows_only_when_the_page_has_one(monkeypatch):

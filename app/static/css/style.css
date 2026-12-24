@@ -334,8 +334,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid #e4572e; outline-offs
 .detail-photo { margin-bottom: 30px; }
 .detail-photo .detail-img { margin-bottom: 0; }
 .detail-photo figcaption { padding: 8px 0 0; font-size: 0.85rem; }
-.place-photo[hidden] { display: none; }
-div.card-thumb, div.detail-img { aspect-ratio: 16 / 9; height: auto; background: #dbe8f1; }
+.place-photo img { background: #dbe8f1; }
 .item-marker.no-photo { background: var(--accent-color); }
 .info-box-content small { display: block; margin-top: 8px; color: #5e5e5e; font-size: 0.7rem; }
 .detail-video { margin: 0 0 24px; }

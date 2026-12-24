@@ -1,5 +1,7 @@
-{# 구글 플레이스 사진 자리. n은 그 장소의 몇 번째 가로 사진인지(0부터). 채우는 일은 photos.js가 한다 #}
-{% macro place_photo(place_id, name, n=0, cls='card-thumb', links=false) %}<figure class="place-photo{% if links %} detail-photo{% endif %}" data-place-id="{{ place_id }}" data-n="{{ n }}" data-alt="{{ name }}"{% if links %} data-links="1"{% endif %}><div class="{{ cls }}"></div></figure>{% endmacro %}
+{# 저장한 구글 사진과 출처. n은 그 장소의 몇 번째 가로 사진인지(0부터). 카드는 통째로 링크라 출처를 글자로만 쓴다 #}
+{% macro place_photo(place_id, name, n=0, cls='card-thumb', links=false) %}{% set p = photo_of(place_id, n) %}{% if p %}<figure class="place-photo{% if links %} detail-photo{% endif %}"><img class="{{ cls }}" src="{{ p.url }}" width="{{ p.width }}" height="{{ p.height }}" alt="{{ name }} {{ t.photo }}"{% if not links %} loading="lazy"{% endif %}>
+        <figcaption>{{ t.photo }}: {% for a in p.by %}{{ credit(a.name, a.url, links) }}{% if not loop.last %}, {% endif %}{% endfor %} · {{ credit('Google Maps', p.maps, links, 'google-maps') }}{% if links and p.report %} · {{ credit(t.photo_report, p.report, true) }}{% endif %}</figcaption></figure>{% endif %}{% endmacro %}
+{% macro credit(text, url, links, cls='') %}{% if links and url %}<a href="{{ url }}" target="_blank" rel="noopener nofollow"{% if cls %} class="{{ cls }}" translate="no"{% endif %}>{{ text }}</a>{% else %}<span{% if cls %} class="{{ cls }}" translate="no"{% endif %}>{{ text }}</span>{% endif %}{% endmacro %}
 {% macro guide_card(g) %}<a href="/guide/{{ g.id }}" class="onsen-card guide-card">
     {{ place_photo(g.photo.place_id, g.photo.name, g.photo.n) }}
     <div class="card-content"><h3 class="card-title">{{ g.title }}</h3><p class="card-summary">{{ g.summary }}</p></div>

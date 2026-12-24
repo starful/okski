@@ -44,7 +44,7 @@ app/
   content/guides/<id>_<lang>.md  가이드
   static/json/items_data.json    build_data.py가 만든 지도 데이터
   static/js/main.js              지도와 필터
-  static/js/photos.js            구글 사진 불러오기
+  static/json/photos.json        저장한 사진의 주소와 출처
   static/images/logo.svg         로고
   templates/
 script/                          데이터 만들기, 로컬 실행
@@ -88,7 +88,7 @@ tests/
 
 ## 사진
 
-Google Places 사진을 볼 때마다 불러온다. 사진이나 사진 주소를 내려받거나 저장하지 않고 `place_id`만 글에 둔다. 테스트가 이것을 확인한다.
+글에는 `place_id`만 둔다. 사진은 Cloud Storage에 저장한 것을 보여 주고, 주소와 출처(찍은 사람, Google 지도 링크, 신고 링크)는 `app/static/json/photos.json`에 있다. 출처는 사진 옆에 항상 표시하며 테스트가 이것을 확인한다.
 
 ## 설정
 

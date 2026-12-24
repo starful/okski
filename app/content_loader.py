@@ -23,6 +23,12 @@ DOC_ID = re.compile(rf"([a-z0-9_]+)_({'|'.join(LANGS)})")
 
 CACHED_DATA = json.loads((ROOT / "static/json/items_data.json").read_text(encoding="utf-8"))
 RESORTS = CACHED_DATA[SITE_CONFIG["data_key"]]
+PHOTOS = json.loads((ROOT / "static/json/photos.json").read_text(encoding="utf-8"))  # "<place_id>/<n>": 저장한 사진과 출처
+
+
+def photo_of(place_id, n=0):
+    """그 장소의 n번째 가로 사진. 없으면 None이고 화면은 사진 자리를 그리지 않는다."""
+    return PHOTOS.get(f"{place_id}/{n}")
 
 
 def load_guides():

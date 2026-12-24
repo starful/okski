@@ -24,6 +24,7 @@ from .content_loader import (  # noqa: F401  (tests read these from here)
     filter_buttons,
     in_lang,
     page_url,
+    photo_of,
 )
 from .i18n import LOCALES, T
 from .reactions import reactions_bp
@@ -43,7 +44,7 @@ def shared():
     lang = current_lang()
     return {"site": SITE_CONFIG, "live": LIVE, "total_items": len(in_lang(RESORTS, lang)), "last_updated": CACHED_DATA["last_updated"],
             "lang": lang, "t": T[lang], "langs": LANGS, "locales": LOCALES, "url": lambda p: page_url(p, lang),
-            "family_sites": family_sites(lang), "maps_key": MAPS_KEY}
+            "family_sites": family_sites(lang), "maps_key": MAPS_KEY, "photo_of": photo_of}
 
 
 @app.before_request
