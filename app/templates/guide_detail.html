@@ -1,4 +1,4 @@
-{% extends 'base.html' %}{% from '_cards.html' import place_photo with context %}
+{% extends 'base.html' %}{% from '_cards.html' import place_photo, checked_date, back_to_map with context %}
 {% block title %}{{ post.title }} | {{ site.site_name }}{% endblock %}
 {% block description %}{{ post.summary }}{% endblock %}
 {% block ogtype %}article{% endblock %}
@@ -8,7 +8,7 @@
 <article class="detail-container">
     <div class="detail-header">
         <h1 class="detail-title">{{ post.title }}</h1>
-        <p class="checked">{{ t.checked }}: {{ post.checked }}</p>
+        {{ checked_date(post) }}
     </div>
     {{ place_photo(post.photo.place_id, post.photo.name, post.photo.n, 'detail-img', true) }}
     <div class="detail-content">{{ content|safe }}</div>
@@ -16,7 +16,7 @@
     {% include 'partials/share_bar.html' %}
     {% include 'partials/reactions.html' %}
     <section class="related"><h2>{{ t.by_resort }}</h2><ul>{% for r in resorts %}<li><a href="{{ r.link }}">{{ r.title }}</a></li>{% endfor %}</ul></section>
-    <div class="back-row"><a href="{{ url('/') }}" class="back-btn">🗺️ {{ t.back_map }}</a></div>
+    {{ back_to_map() }}
 </article>
 </main>
 {% endblock %}

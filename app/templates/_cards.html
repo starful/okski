@@ -2,6 +2,8 @@
 {% macro place_photo(place_id, name, n=0, cls='card-thumb', links=false) %}{% set p = photo_of(place_id, n) %}{% if p %}<figure class="place-photo{% if links %} detail-photo{% endif %}"><img class="{{ cls }}" src="{{ p.url }}" width="{{ p.width }}" height="{{ p.height }}" alt="{{ name }} {{ t.photo }}"{% if not links %} loading="lazy"{% endif %}>
         <figcaption>{{ t.photo }}: {% for a in p.by %}{{ credit(a.name, a.url, links) }}{% if not loop.last %}, {% endif %}{% endfor %} · {{ credit('Google Maps', p.maps, links, 'google-maps') }}{% if links and p.report %} · {{ credit(t.photo_report, p.report, true) }}{% endif %}</figcaption></figure>{% endif %}{% endmacro %}
 {% macro credit(text, url, links, cls='') %}{% if links and url %}<a href="{{ url }}" target="_blank" rel="noopener nofollow"{% if cls %} class="{{ cls }}" translate="no"{% endif %}>{{ text }}</a>{% else %}<span{% if cls %} class="{{ cls }}" translate="no"{% endif %}>{{ text }}</span>{% endif %}{% endmacro %}
+{% macro checked_date(post) %}<p class="checked">{{ t.checked }}: {{ post.checked }}</p>{% endmacro %}
+{% macro back_to_map() %}<div class="back-row"><a href="{{ url('/') }}" class="back-btn">🗺️ {{ t.back_map }}</a></div>{% endmacro %}
 {% macro guide_card(g) %}<a href="/guide/{{ g.id }}" class="onsen-card guide-card">
     {{ place_photo(g.photo.place_id, g.photo.name, g.photo.n) }}
     <div class="card-content"><h3 class="card-title">{{ g.title }}</h3><p class="card-summary">{{ g.summary }}</p></div>
