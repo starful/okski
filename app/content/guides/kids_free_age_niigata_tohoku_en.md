@@ -56,7 +56,7 @@ Yes. The free children's ticket is issued at the ticket counter in exchange for 
 
 Source: [Appi Kogen Snow Resort Official Ticket Price List](https://www.appi.co.jp/snow-mountain-resort/ticket/) · checked 2026-12-25
 
-For reference, the adult (age 13 and up) 1-day ticket at Appi Kogen during the 2026-27 Regular Season, 19 December 2026 to 28 March 2027, costs 9,500 yen.
+For reference, the adult (age 13 and up) Blue Pass 1-day ticket at Appi Kogen during the 2026-27 Regular Season, 19 December 2026 to 28 March 2027, costs 9,500 yen.
 
 ## Where can I check current lift prices and conditions?
 
