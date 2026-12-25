@@ -24,7 +24,7 @@ Karuizawa Prince Hotel Ski Resort is in Karuizawa, Nagano Prefecture, and can be
 
 ## Why choose this resort
 
-Every child up to and including elementary school age rides the lifts for free at all times. This is a flat rule, not a seasonal promotion, so families do not need to check dates or buy a child's lift pass.
+Every child up to and including elementary school age rides the lifts for free at all times. A child's ticket bought online in advance carries a 100 yen handling fee, and children below elementary school age must ride with a guardian.
 
 Getting to the resort is also simple. A free shuttle bus runs between the resort and the south exit of Karuizawa Station on the Hokuriku Shinkansen (via Nagano), and no reservation is required, so travellers can simply show up and board. For those who would rather not wait for the bus, the south exit is also about a 2-minute taxi ride or about a 10-minute walk from the slopes.
 
@@ -38,12 +38,18 @@ Guests staying at the Prince Hotel have an added advantage: the hotel is within 
 | 1-day ticket, early season (10/31–12/18), online | 7,500 yen |
 | 1-day ticket, regular season, ticket window | 10,000 yen |
 | 1-day ticket, regular season, online | 9,500 yen |
-| 1-day ticket, peak season, ticket window | 12,000 yen |
-| 1-day ticket, peak season, online | 11,500 yen |
-| 1-day ticket, top season, ticket window | 13,000 yen |
-| 1-day ticket, top season, online | 12,500 yen |
+| 1-day ticket, top season, ticket window | 12,000 yen |
+| 1-day ticket, top season, online | 11,500 yen |
+| 1-day ticket, high top season, ticket window | 13,000 yen |
+| 1-day ticket, high top season, online | 12,500 yen |
 | 1-day ticket, spring season, ticket window | 8,000 yen |
 | 1-day ticket, spring season, online | 7,500 yen |
+
+Dates for each season:
+- Regular season: 19–25 December 2026; 5–8, 12–15, 18–22 and 25–29 January, 24–26 February, 1–5, 8–19 and 22 March 2027
+- Top season: 26–28 December 2026; 4, 16–17, 23–24 and 30–31 January, 1–5, 8–10, 15–19 and 27–28 February, 6–7 and 20–21 March 2027
+- High top season: 29 December 2026 – 3 January 2027; 9–11 January, 6–7, 11–14 and 20–23 February 2027
+- Spring season: 23–31 March 2027
 
 Source: [princehotels.co.jp](https://www.princehotels.co.jp/ski/karuizawa/winter/lift/) · 2026-27 season
 

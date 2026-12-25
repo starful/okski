@@ -24,7 +24,7 @@ Zao Onsen Ski Resort, in Yamagata Prefecture, has both family-friendly slopes an
 
 From Tokyo, the fastest way to reach the area is by shinkansen. The Yamagata Shinkansen runs from Tokyo Station to JR Yamagata Station in as little as 2 hours and 22 minutes. Alternatively, the Tohoku Shinkansen reaches JR Sendai Station in as little as 1 hour and 29 minutes. From JR Yamagata Station platform 1, a bus to Zao Onsen Bus Terminal takes about 40 minutes.
 
-Travellers coming from Sendai can also take a direct highway bus. The first bus of the day departs Sendai Station East Exit (bus stop 76) at 08:00 and arrives at Zao Onsen Bus Terminal at 09:25. For the return trip, the first bus from Zao Onsen Bus Terminal departs at 15:30 and arrives back at Sendai Station East Exit (bus stop 76) at 16:55. Check the official timetable for other departures and days of operation, since schedules can change.
+Travellers coming from Sendai can also take a direct highway bus, which must be reserved and runs until 14 March 2027. On weekdays, the first bus departs Sendai Station East Exit (bus stop 76) at 08:00 and arrives at Zao Onsen Bus Terminal at 09:25, and the first return bus departs at 15:30 and arrives back at Sendai Station East Exit at 16:55. On Saturdays, Sundays, public holidays and from 29 December to 3 January, there is also an earlier bus at 07:00 (arriving 08:25) and an earlier return bus at 10:30 (arriving 11:55). Check the official timetable for other departures and days of operation, since schedules can change.
 
 ## Courses
 
@@ -36,7 +36,7 @@ The 2026/27 season was scheduled to open on 12 December 2026, but on 11 December
 
 ## Night Skiing
 
-Night skiing runs daily from 19 December 2026 to 28 February 2027, and also on 6–7 March 2027, from 17:00 to 21:00. An adult night ticket for the Uwanodai slope costs 3,000 yen. This is useful if your daytime schedule is tight, but it is worth knowing that night skiing is limited to the Uwanodai slope only, so the terrain available after dark is much smaller than during the day.
+Night skiing runs daily until 28 February 2027, and also on 6–7 March 2027, from 17:00 to 21:00. An adult night ticket for the Uwanodai slope costs 3,000 yen. This is useful if your daytime schedule is tight, but it is worth knowing that night skiing is limited to the Uwanodai slope only, so the terrain available after dark is much smaller than during the day.
 
 ## Terrain Parks and Kids' Area
 
