@@ -14,16 +14,17 @@ day_cost: "리프트 7,000엔"
 summary: "신칸센역에서 곤돌라로 바로 이어집니다. 빈손으로 갔을 때 드는 돈과 셔틀 이용법을 정리했습니다."
 date: 2026-12-23
 checked: 2026-12-23
+updated: 2026-12-29
 sources:
   - {name: "갈라유자와 요금·영업 기간", url: "https://gala.co.jp/winter/hours-pricing/"}
   - {name: "갈라유자와 교통", url: "https://gala.co.jp/winter/access/"}
   - {name: "갈라유자와 장비 대여", url: "https://gala.co.jp/winter/rental/"}
-  - {name: "갈라유자와 12월 23일 영업 정보", url: "https://gala.co.jp/winter/information/today/"}
+  - {name: "갈라유자와 12월 29일 영업 정보", url: "https://gala.co.jp/winter/information/today/"}
 ---
 
 **갈라유자와는 신칸센역과 스키장이 붙어 있어 도쿄에서 당일로 다녀오기 가장 쉽습니다.** 장비와 옷을 모두 빌리면 어른 한 명에 19,000엔이 들고, 여기에 신칸센 요금이 더해집니다.
 
-**12월 23일 현재 눈이 적어 스키와 보드를 탈 수 없습니다.** 곤돌라와 눈놀이만 운영합니다. 원래 일정은 2026년 12월 19일부터 2027년 5월 5일까지입니다. 가기 전에 [오늘의 영업 정보](https://gala.co.jp/winter/information/today/)를 꼭 확인하세요.
+**12월 29일 현재 스키와 보드를 탈 수 있지만, 일부 코스만 열었습니다.** 코스 폭이 좁거나 땅이 드러난 곳이 있어 장비에 흠이 날 수 있다고 스키장이 안내합니다. 시즌은 2027년 5월 5일까지 예정입니다. 여는 코스는 날마다 바뀌니 가기 전에 [오늘의 영업 정보](https://gala.co.jp/winter/information/today/)를 꼭 확인하세요.
 
 ## 가는 법
 

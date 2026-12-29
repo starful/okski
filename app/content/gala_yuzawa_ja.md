@@ -14,16 +14,17 @@ day_cost: "リフト券 7,000円"
 summary: "新幹線の駅からそのままゴンドラに乗れます。手ぶらで行ったときの費用と、シャトルバスの使い方をまとめました。"
 date: 2026-12-23
 checked: 2026-12-23
+updated: 2026-12-29
 sources:
   - {name: "GALA湯沢 料金・営業期間", url: "https://gala.co.jp/winter/hours-pricing/"}
   - {name: "GALA湯沢 アクセス", url: "https://gala.co.jp/winter/access/"}
   - {name: "GALA湯沢 レンタル", url: "https://gala.co.jp/winter/rental/"}
-  - {name: "GALA湯沢 12月23日の営業情報", url: "https://gala.co.jp/winter/information/today/"}
+  - {name: "GALA湯沢 12月29日の営業情報", url: "https://gala.co.jp/winter/information/today/"}
 ---
 
 **GALA湯沢は新幹線の駅とスキー場がつながっていて、東京から最も日帰りしやすいスキー場です。** 板もウェアもすべて借りると大人1人19,000円で、これに新幹線代が加わります。
 
-**12月23日の時点では雪が少なく、スキーもスノーボードもできません。** ゴンドラと雪遊びだけの営業です。本来の営業期間は2026年12月19日から2027年5月5日までです。出かける前に[本日の営業情報](https://gala.co.jp/winter/information/today/)を確認してください。
+**12月29日の時点でスキーもスノーボードもできますが、滑れるのは一部のコースだけです。** コース幅が狭い所や地面が出ている所があり、板に傷がつくことがあるとスキー場が案内しています。営業は2027年5月5日までの予定です。滑れるコースは日ごとに変わるので、出かける前に[本日の営業情報](https://gala.co.jp/winter/information/today/)を確認してください。
 
 ## 行き方
 

@@ -14,17 +14,19 @@ day_cost: "Return bus + lift ticket 9,000 yen"
 summary: "A ski resort in a hot spring village. The winter bus timetable, the station name that misleads visitors, and lessons in English."
 date: 2026-12-23
 checked: 2026-12-23
+updated: 2026-12-29
 sources:
   - {name: "Nozawa Onsen Tourism Association: access and bus times", url: "https://nozawakanko.jp/access/"}
   - {name: "Nozawa Onsen lift prices", url: "https://nozawaski.com/winter/lift_price/"}
-  - {name: "Nozawa Onsen opening delay", url: "https://nozawaski.com/report/41783/"}
+  - {name: "Nozawa Onsen operations, checked December 29", url: "https://nozawaski.com/"}
+  - {name: "Nozawa Onsen Tourism Association: reopening on December 26", url: "https://nozawakanko.jp/"}
   - {name: "Nozawa Onsen resort rental shop", url: "https://en.nozawaski.com/the-mountain/hire/resort-rental-shop/"}
   - {name: "Nozawa Onsen Ski School in English", url: "https://en.nozawaski.com/the-mountain/lesson/ski-school/"}
 ---
 
 **Take the bullet train to Iiyama Station, then the Nozawa Onsen Liner bus for about 25 minutes.** The bus costs 600 yen for adults and 300 yen for children, and it is the only change you make after the train.
 
-**The ski area had not opened when we checked on December 23.** Opening was delayed by a lack of snow and the resort is aiming for December 28. Until December 27 only the sightseeing gondola runs. The date may move again, so check the [resort's notices](https://en.nozawaski.com/).
+**The ski area reopened on December 26, and as of December 29 only some courses are open.** You cannot ski back down to the base, so you ride the gondola down as well. Night skiing is off until the Nagasaka slope opens. Open courses change daily, so check the [resort's notices](https://en.nozawaski.com/).
 
 ## Get off at Iiyama, not Togari-Nozawaonsen
 

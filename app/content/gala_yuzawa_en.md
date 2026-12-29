@@ -14,16 +14,17 @@ day_cost: "Lift ticket 7,000 yen"
 summary: "The gondola starts inside a bullet train station. What a day costs if you rent everything, and how the shuttle works."
 date: 2026-12-23
 checked: 2026-12-23
+updated: 2026-12-29
 sources:
   - {name: "GALA Yuzawa prices and season", url: "https://gala.co.jp/winter/hours-pricing/"}
   - {name: "GALA Yuzawa access", url: "https://gala.co.jp/winter/access/"}
   - {name: "GALA Yuzawa rental", url: "https://gala.co.jp/winter/rental/"}
-  - {name: "GALA Yuzawa operations on December 23", url: "https://gala.co.jp/winter/information/today/"}
+  - {name: "GALA Yuzawa operations on December 29", url: "https://gala.co.jp/winter/information/today/"}
 ---
 
 **GALA Yuzawa is the easiest ski day trip from Tokyo, because the bullet train station is inside the resort building.** With skis and clothing rented, an adult day costs 19,000 yen plus the train.
 
-**As of December 23 there is not enough snow to ski or snowboard.** Only the gondola and snow play are running. The planned season is December 19, 2026 to May 5, 2027. Check [today's operations](https://gala.co.jp/winter/information/today/) before you buy a train ticket.
+**As of December 29 you can ski and snowboard, but only some courses are open.** The resort warns of narrow sections and bare ground that can scratch your skis or board. The season is planned to run until May 5, 2027. Open courses change daily, so check [today's operations](https://gala.co.jp/winter/information/today/) before you buy a train ticket.
 
 ## Getting there
 
