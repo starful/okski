@@ -14,6 +14,7 @@ day_cost: "Bus + lift package 9,800 yen"
 summary: "The bus and lift package is the cheapest way in. Booking deadlines in English, and why to reserve the return."
 date: 2026-12-23
 checked: 2026-12-23
+updated: 2026-12-29
 sources:
   - {name: "Chuo Bus: Sapporo Kokusai ski bus", url: "https://teikan.chuo-bus.co.jp/ski_bus/sapporo-kokusai/"}
   - {name: "Sapporo Kokusai access", url: "https://www.sapporo-kokusai.jp/access/"}
@@ -25,7 +26,7 @@ sources:
 
 **Book the bus by noon the day before and you can go from central Sapporo without changing.** A package with the return bus and a day ticket is 9,800 yen.
 
-**As of December 23 the resort is open, with 180 cm of snow at the top.**
+**As of December 29 the resort is open, with 230 cm of snow at the top.**
 
 ## Getting there
 

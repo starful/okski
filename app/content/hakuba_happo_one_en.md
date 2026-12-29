@@ -14,19 +14,21 @@ day_cost: "Return bus + lift ticket 16,800 yen"
 summary: "A big mountain that suits two days or more. Buses you can take without booking, and the last one back."
 date: 2026-12-23
 checked: 2026-12-23
+updated: 2026-12-29
 sources:
   - {name: "Alpico Nagano to Hakuba route", url: "https://www.alpico.co.jp/traffic/express/nagano_hakuba/"}
   - {name: "Winter timetable (PDF)", url: "https://www.alpico.co.jp/traffic/datas/files/2026/11/12/d735030155c6b582e23e0982f7cfb11d135e4de1.pdf"}
   - {name: "Winter fares (PDF)", url: "https://www.alpico.co.jp/traffic/datas/files/2026/11/12/89b93bedcc9c552023565774d2c5f783fdf495ce.pdf"}
   - {name: "Happo-one lift prices", url: "https://www.happo-one.jp/ticket/"}
-  - {name: "Happo-one operations from December 23", url: "https://www.happo-one.jp/news/39887/"}
+  - {name: "Happo-one lift and course status, checked December 29", url: "https://www.happo-one.jp/gelande/lift"}
+  - {name: "Happo-one lift closure from December 30", url: "https://www.happo-one.jp/news/40420/"}
   - {name: "Happo Information Center in English", url: "https://www.happo-one.jp/en/info"}
   - {name: "Happo-one ski schools in English", url: "https://www.happo-one.jp/en/school/"}
 ---
 
 **Take the bullet train to Nagano Station, then the express bus to Hakuba from the east exit.** The direct bus to Happo takes about 70 minutes and costs 3,500 yen one way. A return bus and a day ticket come to 16,800 yen, so Hakuba makes more sense for two days or more than for one.
 
-**As of December 23 only some upper courses are open.** You cannot ski down to the base, so you ride the gondola both ways. The day ticket is 6,400 yen until December 25.
+**As of December 29 only some courses are open, but you can ski all the way down to the base.** The Riesen Quad lift is out of service from December 30, so expect queues for the gondola. Open courses change daily, so check the [lift and course status](https://www.happo-one.jp/gelande/lift) before you go.
 
 ## Two kinds of bus share the route
 

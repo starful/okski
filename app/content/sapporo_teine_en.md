@@ -13,6 +13,7 @@ day_cost: "Return trip + lift ticket 11,520 yen"
 summary: "Reach it from Sapporo without a booking and ski until 8 p.m. Which stop to get off at, and lessons in English."
 date: 2026-12-23
 checked: 2026-12-23
+updated: 2026-12-29
 sources:
   - {name: "Sapporo Teine conditions", url: "https://sapporo-teine.com/snow/"}
   - {name: "Sapporo Teine by train and bus", url: "https://sapporo-teine.com/snow/access/other"}
@@ -24,7 +25,7 @@ sources:
 
 **You can reach Sapporo Teine from Sapporo Station without booking anything.** The train and bus cost 1,360 yen one way. A return trip and an online day ticket come to 11,520 yen.
 
-**As of December 23 the resort is open, with 180 cm of snow at the top.**
+**As of December 29 the resort is open, with 200 cm of snow at the top.**
 
 ## Getting there
 

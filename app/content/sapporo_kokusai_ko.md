@@ -14,6 +14,7 @@ day_cost: "버스 + 리프트 묶음 9,800엔"
 summary: "왕복 버스와 1일권을 묶은 표가 쌉니다. 예약 마감 시간과 돌아오는 버스를 정리했습니다."
 date: 2026-12-23
 checked: 2026-12-23
+updated: 2026-12-29
 sources:
   - {name: "주오버스 삿포로 국제 스키장선", url: "https://teikan.chuo-bus.co.jp/ski_bus/sapporo-kokusai/"}
   - {name: "삿포로 국제 스키장 교통", url: "https://www.sapporo-kokusai.jp/access/"}
@@ -24,7 +25,7 @@ sources:
 
 **전날까지 버스를 예약하면 갈아타지 않고 갈 수 있습니다.** 왕복 버스와 1일권을 묶은 표가 9,800엔입니다.
 
-**12월 23일 현재 영업 중이고 정상 적설은 180cm입니다.**
+**12월 29일 현재 영업 중이고 정상 적설은 230cm입니다.**
 
 ## 가는 법
 
