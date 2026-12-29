@@ -7,13 +7,16 @@ photo_n: 1
 summary: "How to reach five resorts, what a day costs with rental gear, the last bus back, luggage, English lessons and when to book."
 date: 2026-12-23
 checked: 2026-12-23
+updated: 2026-12-29
 sources:
   - {name: "GALA Yuzawa prices and season", url: "https://gala.co.jp/winter/hours-pricing/"}
-  - {name: "GALA Yuzawa operations on December 23", url: "https://gala.co.jp/winter/information/today/"}
+  - {name: "GALA Yuzawa operations on December 29", url: "https://gala.co.jp/winter/information/today/"}
   - {name: "Nozawa Onsen lift prices", url: "https://nozawaski.com/winter/lift_price/"}
-  - {name: "Nozawa Onsen opening delay", url: "https://nozawaski.com/report/41783/"}
+  - {name: "Nozawa Onsen operations, checked December 29", url: "https://nozawaski.com/"}
+  - {name: "Nozawa Onsen Tourism Association: reopening on December 26", url: "https://nozawakanko.jp/"}
   - {name: "Happo-one lift prices", url: "https://www.happo-one.jp/ticket/"}
-  - {name: "Happo-one operations from December 23", url: "https://www.happo-one.jp/news/39887/"}
+  - {name: "Happo-one operations from December 28", url: "https://www.happo-one.jp/news/39887/"}
+  - {name: "Happo-one lift closure from December 30", url: "https://www.happo-one.jp/news/40420/"}
   - {name: "Sapporo Teine prices and lift hours", url: "https://sapporo-teine.com/snow/lift-time"}
   - {name: "Sapporo Teine conditions", url: "https://sapporo-teine.com/snow/"}
   - {name: "Chuo Bus: Sapporo Kokusai ski bus", url: "https://teikan.chuo-bus.co.jp/ski_bus/sapporo-kokusai/"}
@@ -128,13 +131,13 @@ A highway bus also runs from Shinjuku to Hakuba all year. It needs a reservation
 
 ## Are they open now?
 
-**This is what each resort had posted on December 23, 2026.** Honshu is short of snow and Sapporo has plenty. This changes within days, so check the sources below before you leave.
+**This is what each resort had posted on December 29, 2026.** All five are open, but the three on Honshu have only some courses running. This changes within days, so check the sources below before you leave.
 
-- **GALA Yuzawa:** no skiing or snowboarding yet. Only the gondola and snow play are running.
-- **Nozawa Onsen:** opening delayed. The resort is aiming for December 28, with only the sightseeing gondola until the 27th.
-- **Hakuba Happo-one:** some upper courses only. You ride the gondola both ways.
-- **Sapporo Kokusai:** open, 180 cm of snow at the top.
-- **Sapporo Teine:** open, 180 cm of snow at the top.
+- **GALA Yuzawa:** some courses only, with bare ground in places.
+- **Nozawa Onsen:** some courses only. You ride the gondola down as well, and there is no night skiing for now.
+- **Hakuba Happo-one:** mainly the upper courses. The Riesen Quad lift is out of service from December 30, so expect queues for the gondola.
+- **Sapporo Kokusai:** open, 230 cm of snow at the top.
+- **Sapporo Teine:** open, 200 cm of snow at the top.
 
 Be careful with a New Year trip to Honshu. Happo-one says it does not refund online tickets even when lifts stop.
 

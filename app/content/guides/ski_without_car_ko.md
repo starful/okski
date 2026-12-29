@@ -7,13 +7,16 @@ photo_n: 1
 summary: "다섯 곳의 가는 길, 장비 대여비를 넣은 하루 비용, 돌아오는 막차, 짐 보관과 예약 순서를 정리했습니다."
 date: 2026-12-23
 checked: 2026-12-23
+updated: 2026-12-29
 sources:
   - {name: "갈라유자와 요금·영업 기간", url: "https://gala.co.jp/winter/hours-pricing/"}
-  - {name: "갈라유자와 12월 23일 영업 정보", url: "https://gala.co.jp/winter/information/today/"}
+  - {name: "갈라유자와 12월 29일 영업 정보", url: "https://gala.co.jp/winter/information/today/"}
   - {name: "노자와온천 스키장 요금", url: "https://nozawaski.com/winter/lift_price/"}
-  - {name: "노자와온천 개장 연기 안내", url: "https://nozawaski.com/report/41783/"}
+  - {name: "노자와온천 스키장 영업 안내 (12월 29일 확인)", url: "https://nozawaski.com/"}
+  - {name: "노자와온천 관광협회 12월 26일 영업 재개 소식", url: "https://nozawakanko.jp/"}
   - {name: "핫포오네 요금", url: "https://www.happo-one.jp/ticket/"}
-  - {name: "핫포오네 12월 23일 영업 정보", url: "https://www.happo-one.jp/news/39887/"}
+  - {name: "핫포오네 12월 28일부터의 영업 정보", url: "https://www.happo-one.jp/news/39887/"}
+  - {name: "핫포오네 12월 30일부터의 리프트 운휴 안내", url: "https://www.happo-one.jp/news/40420/"}
   - {name: "삿포로 테이네 요금", url: "https://sapporo-teine.com/snow/lift-time"}
   - {name: "삿포로 테이네 현황", url: "https://sapporo-teine.com/snow/"}
   - {name: "삿포로 국제 스키버스", url: "https://teikan.chuo-bus.co.jp/ski_bus/sapporo-kokusai/"}
@@ -119,13 +122,13 @@ sources:
 
 ## 지금 열려 있나요
 
-**2026년 12월 23일에 각 스키장 공지를 확인한 내용입니다.** 혼슈는 눈이 모자라고 삿포로는 넉넉합니다. 며칠 사이에 바뀌므로 출발 전에 아래 출처에서 다시 확인하세요.
+**2026년 12월 29일에 각 스키장 공지를 확인한 내용입니다.** 다섯 곳 모두 영업 중이지만 혼슈의 세 곳은 일부 코스만 열었습니다. 며칠 사이에 바뀌므로 출발 전에 아래 출처에서 다시 확인하세요.
 
-- **갈라유자와:** 눈이 적어 스키와 보드를 탈 수 없습니다. 곤돌라와 눈놀이만 운영합니다.
-- **노자와온천:** 개장을 미뤘습니다. 12월 28일 개장을 목표로 준비하고, 27일까지는 관광 곤돌라만 다닙니다.
-- **핫포오네:** 산 위쪽 일부 코스만 열었습니다. 아래쪽은 탈 수 없어 곤돌라로 오르내립니다.
-- **삿포로 국제:** 영업 중이고 정상 적설은 180cm입니다.
-- **삿포로 테이네:** 영업 중이고 정상 적설은 180cm입니다.
+- **갈라유자와:** 일부 코스만 열었습니다. 땅이 드러난 곳이 있습니다.
+- **노자와온천:** 일부 코스만 열었습니다. 내려올 때도 곤돌라를 타야 하고, 야간 스키는 쉽니다.
+- **핫포오네:** 산 위쪽 코스를 중심으로 열었습니다. 12월 30일부터 리젠 쿼드 리프트가 고장으로 쉬어 곤돌라가 붐빌 수 있습니다.
+- **삿포로 국제:** 영업 중이고 정상 적설은 230cm입니다.
+- **삿포로 테이네:** 영업 중이고 정상 적설은 200cm입니다.
 
 연말에 혼슈로 간다면 특히 조심하세요. 핫포오네는 리프트가 멈춰도 온라인 구매분을 환불하지 않는다고 안내합니다.
 
