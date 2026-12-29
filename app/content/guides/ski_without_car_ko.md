@@ -15,7 +15,7 @@ sources:
   - {name: "노자와온천 스키장 영업 안내 (12월 29일 확인)", url: "https://nozawaski.com/"}
   - {name: "노자와온천 관광협회 12월 26일 영업 재개 소식", url: "https://nozawakanko.jp/"}
   - {name: "핫포오네 요금", url: "https://www.happo-one.jp/ticket/"}
-  - {name: "핫포오네 12월 28일부터의 영업 정보", url: "https://www.happo-one.jp/news/39887/"}
+  - {name: "핫포오네 리프트·코스 현황 (12월 29일 확인)", url: "https://www.happo-one.jp/gelande/lift"}
   - {name: "핫포오네 12월 30일부터의 리프트 운휴 안내", url: "https://www.happo-one.jp/news/40420/"}
   - {name: "삿포로 테이네 요금", url: "https://sapporo-teine.com/snow/lift-time"}
   - {name: "삿포로 테이네 현황", url: "https://sapporo-teine.com/snow/"}
@@ -126,7 +126,7 @@ sources:
 
 - **갈라유자와:** 일부 코스만 열었습니다. 땅이 드러난 곳이 있습니다.
 - **노자와온천:** 일부 코스만 열었습니다. 내려올 때도 곤돌라를 타야 하고, 야간 스키는 쉽니다.
-- **핫포오네:** 산 위쪽 코스를 중심으로 열었습니다. 12월 30일부터 리젠 쿼드 리프트가 고장으로 쉬어 곤돌라가 붐빌 수 있습니다.
+- **핫포오네:** 일부 코스만 열었지만 산 아래까지 내려올 수 있습니다. 12월 30일부터 리젠 쿼드 리프트가 고장으로 쉬어 곤돌라가 붐빌 수 있습니다.
 - **삿포로 국제:** 영업 중이고 정상 적설은 230cm입니다.
 - **삿포로 테이네:** 영업 중이고 정상 적설은 200cm입니다.
 

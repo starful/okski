@@ -15,7 +15,7 @@ sources:
   - {name: "Nozawa Onsen operations, checked December 29", url: "https://nozawaski.com/"}
   - {name: "Nozawa Onsen Tourism Association: reopening on December 26", url: "https://nozawakanko.jp/"}
   - {name: "Happo-one lift prices", url: "https://www.happo-one.jp/ticket/"}
-  - {name: "Happo-one operations from December 28", url: "https://www.happo-one.jp/news/39887/"}
+  - {name: "Happo-one lift and course status, checked December 29", url: "https://www.happo-one.jp/gelande/lift"}
   - {name: "Happo-one lift closure from December 30", url: "https://www.happo-one.jp/news/40420/"}
   - {name: "Sapporo Teine prices and lift hours", url: "https://sapporo-teine.com/snow/lift-time"}
   - {name: "Sapporo Teine conditions", url: "https://sapporo-teine.com/snow/"}
@@ -135,7 +135,7 @@ A highway bus also runs from Shinjuku to Hakuba all year. It needs a reservation
 
 - **GALA Yuzawa:** some courses only, with bare ground in places.
 - **Nozawa Onsen:** some courses only. You ride the gondola down as well, and there is no night skiing for now.
-- **Hakuba Happo-one:** mainly the upper courses. The Riesen Quad lift is out of service from December 30, so expect queues for the gondola.
+- **Hakuba Happo-one:** some courses only, but you can ski down to the base. The Riesen Quad lift is out of service from December 30, so expect queues for the gondola.
 - **Sapporo Kokusai:** open, 230 cm of snow at the top.
 - **Sapporo Teine:** open, 200 cm of snow at the top.
 

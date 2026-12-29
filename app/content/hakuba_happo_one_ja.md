@@ -14,17 +14,19 @@ day_cost: "バス往復 + リフト券 16,800円"
 summary: "2日以上滑るときに向く大きな山です。予約なしで乗れるバスと、帰りの最終便をまとめました。"
 date: 2026-12-23
 checked: 2026-12-23
+updated: 2026-12-29
 sources:
   - {name: "アルピコ交通 長野-白馬線", url: "https://www.alpico.co.jp/traffic/express/nagano_hakuba/"}
   - {name: "冬の時刻表（PDF）", url: "https://www.alpico.co.jp/traffic/datas/files/2026/11/12/d735030155c6b582e23e0982f7cfb11d135e4de1.pdf"}
   - {name: "冬の運賃表（PDF）", url: "https://www.alpico.co.jp/traffic/datas/files/2026/11/12/89b93bedcc9c552023565774d2c5f783fdf495ce.pdf"}
   - {name: "白馬八方尾根 リフト料金", url: "https://www.happo-one.jp/ticket/"}
-  - {name: "白馬八方尾根 12月23日からの営業情報", url: "https://www.happo-one.jp/news/39887/"}
+  - {name: "白馬八方尾根 リフト運行・コース状況（12月29日確認）", url: "https://www.happo-one.jp/gelande/lift"}
+  - {name: "白馬八方尾根 12月30日からのリフト運休のお知らせ", url: "https://www.happo-one.jp/news/40420/"}
 ---
 
 **新幹線で長野駅まで行き、東口から白馬行きの特急バスに乗ります。** 八方までの直行便は約70分、片道3,500円です。バス往復と1日券を合わせると16,800円になるので、日帰りより2日以上滑るときに向いています。
 
-**12月23日の時点では、山の上部の一部コースだけが滑れます。** 下部は滑れないため、上りも下りもゴンドラを使います。1日券は12月25日まで6,400円です。
+**12月29日の時点で滑れるのは一部のコースですが、ふもとまで滑って下りられます。** 12月30日からリーゼンクワッドが故障で運休するため、ゴンドラが混み合いそうです。滑れるコースは日ごとに変わるので、出かける前に[リフト運行・コース状況](https://www.happo-one.jp/gelande/lift)を確認してください。
 
 ## バスは2種類ある
 

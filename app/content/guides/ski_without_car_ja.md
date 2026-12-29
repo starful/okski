@@ -15,7 +15,7 @@ sources:
   - {name: "野沢温泉スキー場 営業のご案内（12月29日確認）", url: "https://nozawaski.com/"}
   - {name: "野沢温泉観光協会 12月26日の営業再開", url: "https://nozawakanko.jp/"}
   - {name: "白馬八方尾根 リフト料金", url: "https://www.happo-one.jp/ticket/"}
-  - {name: "白馬八方尾根 12月28日からの営業情報", url: "https://www.happo-one.jp/news/39887/"}
+  - {name: "白馬八方尾根 リフト運行・コース状況（12月29日確認）", url: "https://www.happo-one.jp/gelande/lift"}
   - {name: "白馬八方尾根 12月30日からのリフト運休のお知らせ", url: "https://www.happo-one.jp/news/40420/"}
   - {name: "サッポロテイネ 料金・運行時間", url: "https://sapporo-teine.com/snow/lift-time"}
   - {name: "サッポロテイネ ゲレンデ状況", url: "https://sapporo-teine.com/snow/"}
@@ -125,7 +125,7 @@ sources:
 
 - **GALA湯沢:** 一部のコースだけです。地面が出ている所があります。
 - **野沢温泉:** 一部のコースだけです。下山にもゴンドラを使い、ナイターは中止しています。
-- **白馬八方尾根:** 上部のコースが中心です。12月30日からリーゼンクワッドが故障で運休するため、ゴンドラが混み合いそうです。
+- **白馬八方尾根:** 一部のコースだけですが、ふもとまで滑って下りられます。12月30日からリーゼンクワッドが故障で運休するため、ゴンドラが混み合いそうです。
 - **札幌国際:** 営業中で、山頂の積雪は230cmです。
 - **サッポロテイネ:** 営業中で、山頂の積雪は200cmです。
 

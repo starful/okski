@@ -14,17 +14,19 @@ day_cost: "버스 왕복 + 리프트 16,800엔"
 summary: "이틀 이상 탈 때 어울리는 큰 산입니다. 예약 없이 타는 버스와 돌아오는 막차 시간을 정리했습니다."
 date: 2026-12-23
 checked: 2026-12-23
+updated: 2026-12-29
 sources:
   - {name: "알피코교통 나가노-하쿠바 노선", url: "https://www.alpico.co.jp/traffic/express/nagano_hakuba/"}
   - {name: "겨울 시간표 PDF", url: "https://www.alpico.co.jp/traffic/datas/files/2026/11/12/d735030155c6b582e23e0982f7cfb11d135e4de1.pdf"}
   - {name: "겨울 요금표 PDF", url: "https://www.alpico.co.jp/traffic/datas/files/2026/11/12/89b93bedcc9c552023565774d2c5f783fdf495ce.pdf"}
   - {name: "핫포오네 요금", url: "https://www.happo-one.jp/ticket/"}
-  - {name: "핫포오네 12월 23일 영업 정보", url: "https://www.happo-one.jp/news/39887/"}
+  - {name: "핫포오네 리프트·코스 현황 (12월 29일 확인)", url: "https://www.happo-one.jp/gelande/lift"}
+  - {name: "핫포오네 12월 30일부터의 리프트 운휴 안내", url: "https://www.happo-one.jp/news/40420/"}
 ---
 
 **신칸센으로 나가노역까지 간 다음 동쪽 출구에서 하쿠바행 특급버스를 탑니다.** 핫포까지 직행으로 약 70분, 편도 3,500엔입니다. 버스 왕복과 1일권을 합치면 16,800엔이라 하루보다 이틀 이상 탈 때 어울립니다.
 
-**12월 23일 현재는 산 위쪽 일부 코스만 열렸습니다.** 아래쪽은 탈 수 없어 곤돌라로 오르내려야 합니다. 12월 25일까지는 1일권이 6,400엔입니다.
+**12월 29일 현재 일부 코스만 열었지만, 산 아래까지 스키로 내려올 수 있습니다.** 12월 30일부터 리젠 쿼드 리프트가 고장으로 쉬어 곤돌라가 붐빌 수 있습니다. 여는 코스는 날마다 바뀌니 가기 전에 [리프트·코스 현황](https://www.happo-one.jp/gelande/lift)을 확인하세요.
 
 ## 버스는 두 종류입니다
 
